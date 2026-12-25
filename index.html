@@ -3,209 +3,471 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Md Asif | Social Media Marketer, Content Creator & AI Visual Specialist</title>
-<meta name="description" content="Md Asif is a Delhi-based Social Media Marketer, Content Creator and AI Visual Specialist creating ad creatives, social content and AI product videos for D2C brands.">
+<title>Md Asif — Social Media Marketer, Content Creator &amp; AI Visual Specialist</title>
+<meta name="description" content="Md Asif is a Delhi-based Social Media Marketer, Content Creator and AI Visual Specialist creating ad creatives, social content and AI product videos for D2C brands. Open to full-time roles in Delhi or remote-India.">
 <style>
   :root{
-    --bg:#0b1020; --panel:#121a33; --panel2:#172242; --text:#f5f7ff; --muted:#b9c2dd;
-    --accent:#ffd84d; --accent2:#6ee7c8; --line:rgba(255,255,255,.12);
+    --paper:#fff4e3; --paper2:#ffe9c9; --ink:#181209; --ink-soft:#4a3d2a;
+    --coral:#ff4b1f; --coral-dark:#c62f08; --lime:#c6f24e; --violet:#6c3df4;
+    --pink:#ffb3d1; --sky:#a8dcff; --card:#fffaf0; --line:#181209;
+    --radius:22px; --shadow:8px 8px 0 var(--ink);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#263a7a 0,transparent 60%),radial-gradient(700px 420px at -10% 20%,#173f3a 0,transparent 55%),var(--bg);color:var(--text);line-height:1.6}
+  body{
+    font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    background:
+      radial-gradient(560px 380px at 92% -60px,rgba(255,75,31,.20),transparent 65%),
+      radial-gradient(520px 360px at -120px 340px,rgba(108,61,244,.16),transparent 65%),
+      var(--paper);
+    color:var(--ink);line-height:1.55;overflow-x:hidden;
+  }
+  ::selection{background:var(--lime);color:var(--ink)}
   a{color:inherit}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-  header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:18px}
-  .brand{font-weight:800;letter-spacing:.02em}
-  .brand span{color:var(--accent)}
-  .links{display:flex;gap:20px;flex-wrap:wrap}
-  .links a{color:var(--muted);text-decoration:none;font-size:.95rem}
-  .links a:hover{color:var(--text)}
-  .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center;padding:72px 0 54px}
-  .eyebrow{display:inline-block;color:#111;background:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:20px}
-  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.03em;margin-bottom:18px}
-  h1 .hl{color:var(--accent)}
-  .role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--accent2);font-weight:650;margin-bottom:16px}
-  .lead{color:var(--muted);font-size:1.06rem;max-width:640px;margin-bottom:28px}
-  .cta{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;border:1px solid var(--line)}
-  .btn.primary{background:var(--accent);color:#111;border-color:transparent}
-  .btn.ghost{background:rgba(255,255,255,.04)}
-  .photo-card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
-  .photo-card img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block;background:#222}
-  .photo-meta{padding:16px 6px 6px}
-  .photo-meta strong{display:block;font-size:1.1rem}
-  .photo-meta span{color:var(--muted);font-size:.95rem}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:10px 0 54px}
-  .stat{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:22px}
-  .stat b{display:block;font-size:2rem;color:var(--accent);line-height:1.1}
-  .stat span{color:var(--muted);font-size:.95rem}
-  section{padding:46px 0}
-  h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.02em;margin-bottom:12px}
-  .sub{color:var(--muted);max-width:720px;margin-bottom:28px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .card{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px}
-  .card h3{margin-bottom:8px;font-size:1.08rem}
-  .card p{color:var(--muted);font-size:.97rem}
-  .tag{display:inline-block;color:var(--accent2);font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px}
-  .timeline{display:grid;gap:16px}
-  .item{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;grid-template-columns:220px 1fr;gap:22px}
-  .when{color:var(--accent);font-weight:700}
-  .item p{color:var(--muted)}
-  .chips{display:flex;flex-wrap:wrap;gap:10px}
-  .chip{border:1px solid var(--line);background:rgba(255,255,255,.05);padding:9px 14px;border-radius:999px;color:var(--muted);font-size:.94rem}
-  .contact{background:linear-gradient(135deg,#1b2a57,#123a35);border:1px solid var(--line);border-radius:24px;padding:36px}
-  .contact p{color:var(--muted);max-width:680px;margin-bottom:24px}
-  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.94rem}
-  @media(max-width:860px){
-    .hero{grid-template-columns:1fr;padding-top:48px}
-    .stats{grid-template-columns:repeat(2,1fr)}
-    .grid{grid-template-columns:1fr}
-    .item{grid-template-columns:1fr;gap:8px}
-    .links{display:none}
+  img{max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  :focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,244,227,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{font-weight:900;letter-spacing:.04em;font-size:1.05rem;text-decoration:none;text-transform:uppercase}
+  .brand em{font-style:normal;background:var(--coral);color:#fff;padding:2px 9px;border-radius:999px}
+  .links{display:none;gap:26px}
+  .links a{text-decoration:none;font-weight:650;color:var(--ink-soft)}
+  .links a:hover{color:var(--coral-dark);text-decoration:underline;text-underline-offset:5px}
+  .nav-cta{text-decoration:none;font-weight:800;background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;border:2px solid var(--ink);transition:transform .18s ease,background .18s ease}
+  .nav-cta:hover{background:var(--coral);transform:translateY(-2px)}
+
+  /* ---------- hero ---------- */
+  .hero{padding:52px 0 30px;position:relative}
+  .kicker{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);border:2px solid var(--line);border-radius:999px;padding:7px 15px;box-shadow:4px 4px 0 var(--ink)}
+  .kicker::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--coral);border:2px solid var(--ink)}
+  h1{font-size:clamp(3.4rem,13vw,8.2rem);line-height:.92;letter-spacing:-.035em;font-weight:900;text-transform:uppercase;margin:26px 0 6px}
+  h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--ink)}
+  h1 .pop{color:var(--coral)}
+  .role-line{font-size:clamp(1.02rem,3.4vw,1.45rem);font-weight:800;margin:14px 0 16px}
+  .role-line .sep{color:var(--coral);padding:0 4px}
+  .lead{font-size:1.08rem;color:var(--ink-soft);max-width:600px;margin-bottom:28px}
+  .lead strong{color:var(--ink)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{display:inline-block;text-decoration:none;font-weight:850;padding:15px 26px;border-radius:999px;border:2px solid var(--line);transition:transform .18s ease,box-shadow .18s ease}
+  .btn.primary{background:var(--coral);color:#fff;box-shadow:5px 5px 0 var(--ink)}
+  .btn.primary:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+  .btn.ghost{background:var(--card);box-shadow:5px 5px 0 var(--ink)}
+  .btn.ghost:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+  .hero-grid{display:grid;gap:40px}
+  .portrait{position:relative;max-width:420px;margin:0 auto;width:100%}
+  .portrait .frame{border:2.5px solid var(--line);border-radius:210px 210px 26px 26px;overflow:hidden;box-shadow:var(--shadow);background:var(--pink)}
+  .portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+  .sticker{position:absolute;font-weight:900;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;border:2px solid var(--line);border-radius:999px;padding:8px 15px;box-shadow:4px 4px 0 var(--ink);white-space:nowrap}
+  .sticker.s1{top:34px;left:-14px;background:var(--lime);transform:rotate(-7deg)}
+  .sticker.s2{bottom:96px;right:-14px;background:var(--sky);transform:rotate(5deg)}
+  .sticker.s3{bottom:-16px;left:26px;background:var(--ink);color:var(--paper);transform:rotate(-3deg)}
+  @keyframes floaty{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-7deg) translateY(-7px)}}
+  .sticker.s1{animation:floaty 4.5s ease-in-out infinite}
+
+  /* ---------- marquee ---------- */
+  .marquee{margin:44px 0 0;background:var(--ink);color:var(--paper);border-top:2px solid var(--line);border-bottom:2px solid var(--line);overflow:hidden;transform:rotate(-1.1deg) scale(1.02)}
+  .marquee-track{display:flex;width:max-content;animation:scroll 26s linear infinite;padding:13px 0}
+  .marquee-track span{font-weight:900;text-transform:uppercase;letter-spacing:.1em;font-size:.95rem;padding:0 22px;white-space:nowrap}
+  .marquee-track .dot{color:var(--coral);padding:0}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:52px 0 8px}
+  .stat{border:2px solid var(--line);border-radius:var(--radius);padding:24px 22px;box-shadow:6px 6px 0 var(--ink);transition:transform .18s ease}
+  .stat:hover{transform:translateY(-4px) rotate(-.6deg)}
+  .stat:nth-child(1){background:var(--lime)}
+  .stat:nth-child(2){background:var(--pink)}
+  .stat:nth-child(3){background:var(--sky)}
+  .stat:nth-child(4){background:var(--paper2)}
+  .stat b{display:block;font-size:clamp(2.3rem,6vw,3.4rem);line-height:1;font-weight:900;letter-spacing:-.03em}
+  .stat span{font-weight:700;color:var(--ink-soft);font-size:.95rem}
+
+  /* ---------- sections ---------- */
+  section{padding:64px 0 8px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+  .sec-tag{font-weight:900;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-dark)}
+  h2{font-size:clamp(2rem,6.5vw,3.5rem);line-height:1.02;letter-spacing:-.03em;font-weight:900;text-transform:uppercase;margin-top:8px}
+  h2 .hl{background:linear-gradient(transparent 58%,var(--lime) 58%)}
+  .sec-sub{color:var(--ink-soft);max-width:520px;font-size:1.02rem}
+
+  /* ---------- work tiles ---------- */
+  .tiles{display:grid;gap:18px}
+  .tile{border:2.5px solid var(--line);border-radius:26px;overflow:hidden;background:var(--card);box-shadow:7px 7px 0 var(--ink);transition:transform .2s ease,box-shadow .2s ease}
+  .tile:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
+  .tile-art{height:190px;position:relative;overflow:hidden;border-bottom:2.5px solid var(--line)}
+  .tile-art .big{position:absolute;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
+  .tile-body{padding:22px}
+  .tile-body h3{font-size:1.22rem;margin-bottom:7px}
+  .tile-body p{color:var(--ink-soft);font-size:.98rem}
+  .tile-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+  .tile-meta span{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--paper)}
+  .art-reels{background:linear-gradient(135deg,#ff4b1f,#ff8a3d)}
+  .art-reels .phone{position:absolute;right:26px;top:20px;width:82px;height:150px;border:3px solid var(--ink);border-radius:16px;background:linear-gradient(180deg,#ffd84d,#ff4b1f);box-shadow:6px 6px 0 rgba(24,18,9,.85)}
+  .art-reels .phone::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:1.7rem;color:#fff;text-shadow:2px 2px 0 var(--ink)}
+  .art-reels .big{left:22px;bottom:20px;color:#fff;font-size:2rem;text-shadow:3px 3px 0 var(--ink)}
+  .art-ai{background:radial-gradient(circle at 78% 22%,#ffe66e 0 52px,transparent 53px),linear-gradient(140deg,#6c3df4,#2a1660)}
+  .art-ai .big{left:22px;top:24px;color:#fff;font-size:2rem}
+  .art-ai .ring{position:absolute;right:34px;bottom:-42px;width:150px;height:150px;border:14px solid var(--lime);border-radius:50%}
+  .art-ads{background:repeating-linear-gradient(-45deg,#c6f24e 0 26px,#b4e63a 26px 52px)}
+  .art-ads .big{left:22px;bottom:20px;font-size:2rem;background:var(--ink);color:var(--lime);padding:4px 14px;transform:rotate(-2deg)}
+  .art-ads .burst{position:absolute;right:30px;top:24px;width:88px;height:88px;background:var(--coral);border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;transform:rotate(10deg);text-align:center;font-size:.8rem;line-height:1.1}
+  .art-social{background:linear-gradient(150deg,#ffb3d1,#ff7ab0)}
+  .art-social .cardlet{position:absolute;width:118px;height:118px;border:2.5px solid var(--ink);border-radius:18px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+  .art-social .c1{right:96px;top:26px;transform:rotate(-8deg)}
+  .art-social .c2{right:26px;top:52px;transform:rotate(7deg);background:var(--sky)}
+  .art-social .big{left:22px;bottom:20px;font-size:1.9rem;color:var(--ink)}
+  .art-meme{background:linear-gradient(135deg,#a8dcff,#5aa9e6)}
+  .art-meme .big{left:22px;top:22px;font-size:2rem;color:#fff;text-shadow:3px 3px 0 var(--ink)}
+  .art-meme .bubble{position:absolute;right:26px;bottom:24px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:10px 16px;font-weight:900;box-shadow:5px 5px 0 var(--ink)}
+  .art-meme .bubble::after{content:"";position:absolute;left:22px;bottom:-11px;width:16px;height:16px;background:#fff;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+  .art-ugc{background:linear-gradient(150deg,#181209,#3a2c14)}
+  .art-ugc .big{left:22px;bottom:20px;color:var(--lime);font-size:2rem}
+  .art-ugc .rec{position:absolute;right:26px;top:24px;color:#fff;font-weight:900;letter-spacing:.12em;display:flex;align-items:center;gap:8px}
+  .art-ugc .rec::before{content:"";width:13px;height:13px;border-radius:50%;background:var(--coral);border:2px solid #fff}
+
+  /* ---------- services / process ---------- */
+  .svc{display:grid;gap:0;border:2.5px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);background:var(--card)}
+  .svc-row{display:grid;gap:6px;padding:24px;border-bottom:2px solid var(--line);transition:background .18s ease}
+  .svc-row:last-child{border-bottom:none}
+  .svc-row:hover{background:var(--paper2)}
+  .svc-num{font-weight:900;color:var(--coral-dark);font-size:.9rem;letter-spacing:.12em}
+  .svc-row h3{font-size:1.25rem}
+  .svc-row p{color:var(--ink-soft);max-width:640px}
+  .process{display:grid;gap:16px}
+  .step{border:2px solid var(--line);border-radius:var(--radius);padding:24px;background:var(--card);box-shadow:6px 6px 0 var(--ink);position:relative}
+  .step .n{font-size:2.6rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:2px var(--coral)}
+  .step h3{margin:12px 0 6px;font-size:1.12rem}
+  .step p{color:var(--ink-soft);font-size:.97rem}
+
+  /* ---------- experience ---------- */
+  .exp{display:grid;gap:18px}
+  .job{border:2.5px solid var(--line);border-radius:26px;padding:28px;background:var(--card);box-shadow:7px 7px 0 var(--ink)}
+  .job.featured{background:var(--ink);color:var(--paper)}
+  .job .when{display:inline-block;font-weight:900;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:5px 13px;margin-bottom:16px}
+  .job.featured .when{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+  .job h3{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.15;margin-bottom:9px}
+  .job p{color:var(--ink-soft);max-width:680px}
+  .job.featured p{color:#e8dcc4}
+  .brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .brands span{font-weight:850;border:2px solid var(--line);border-radius:999px;padding:8px 17px;background:var(--paper)}
+  .brands span:nth-child(1){background:var(--lime)}
+  .brands span:nth-child(2){background:var(--pink)}
+  .brands span:nth-child(3){background:var(--sky)}
+  .brands span:nth-child(4){background:var(--paper2)}
+  .brands .more{background:var(--ink);color:var(--paper)}
+
+  /* ---------- skills / education ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:11px}
+  .chip{font-weight:750;border:2px solid var(--line);border-radius:999px;padding:10px 18px;background:var(--card);box-shadow:4px 4px 0 var(--ink);transition:transform .16s ease,background .16s ease}
+  .chip:hover{transform:translateY(-3px) rotate(-1deg);background:var(--lime)}
+  .edu{display:grid;gap:16px}
+  .edu-card{border:2px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:6px 6px 0 var(--ink)}
+  .edu-card:nth-child(1){background:var(--violet);color:#fff}
+  .edu-card:nth-child(1) p{color:#e3d9ff}
+  .edu-card:nth-child(2){background:var(--card)}
+  .edu-card:nth-child(3){background:var(--lime)}
+  .edu-card .tag{font-size:.76rem;font-weight:900;letter-spacing:.15em;text-transform:uppercase;opacity:.85}
+  .edu-card h3{font-size:1.3rem;margin:9px 0 7px;line-height:1.2}
+  .edu-card p{color:var(--ink-soft);font-size:.98rem}
+
+  /* ---------- contact ---------- */
+  .contact{margin:72px 0 10px;background:var(--coral);border:2.5px solid var(--line);border-radius:32px;box-shadow:10px 10px 0 var(--ink);padding:44px 28px;color:#fff;position:relative;overflow:hidden}
+  .contact::after{content:"✦";position:absolute;right:18px;top:-28px;font-size:9rem;color:rgba(255,255,255,.22);line-height:1}
+  .contact .sec-tag{color:#ffe2d6}
+  .contact h2{color:#fff;max-width:760px}
+  .contact p{color:#ffe9df;max-width:620px;margin:16px 0 30px;font-size:1.05rem;position:relative;z-index:1}
+  .contact .cta-row{position:relative;z-index:1}
+  .contact .btn.primary{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 rgba(24,18,9,.45)}
+  .contact .btn.ghost{background:#fff;color:var(--ink)}
+  footer{padding:44px 0 48px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--ink-soft);font-weight:650;font-size:.95rem}
+  footer a{font-weight:850}
+
+  /* ---------- responsive ---------- */
+  @media(min-width:760px){
+    .links{display:flex}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    .tiles{grid-template-columns:repeat(2,1fr)}
+    .process{grid-template-columns:repeat(2,1fr)}
+    .edu{grid-template-columns:repeat(3,1fr)}
+    .svc-row{grid-template-columns:90px 1fr 1.4fr;align-items:center;gap:20px}
+    .contact{padding:60px 52px}
+  }
+  @media(min-width:1020px){
+    .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center}
+    .portrait{margin:0 0 0 auto}
+    .tiles{grid-template-columns:repeat(3,1fr)}
+    .process{grid-template-columns:repeat(4,1fr)}
+    .exp{grid-template-columns:1.25fr 1fr}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .marquee{transform:none}
   }
 </style>
 </head>
 <body>
+
 <header>
   <div class="wrap">
-    <nav>
-      <div class="brand">MD <span>ASIF</span></div>
+    <nav aria-label="Main">
+      <a class="brand" href="#top">Md <em>Asif</em></a>
       <div class="links">
         <a href="#work">Work</a>
+        <a href="#services">Services</a>
         <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </div>
+      <a class="nav-cta" href="mailto:asifkhan885129@gmail.com">Hire me</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <div class="hero">
-    <div>
-      <span class="eyebrow">Open to full-time roles</span>
-      <h1>Content that stops the scroll. <span class="hl">AI visuals that sell.</span></h1>
-      <p class="role">Social Media Marketer | Content Creator | AI Visual Specialist</p>
-      <p class="lead">I am Md Asif, a Delhi-based social media marketer and AI visual creator. I build ad creatives, social content and AI product videos for D2C brands — from the first hook and script to the final post.</p>
-      <div class="cta">
-        <a class="btn primary" href="mailto:asifkhan885129@gmail.com">Email me</a>
-        <a class="btn ghost" href="#work">See what I do</a>
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">Open to full-time roles · Delhi / Remote-India</span>
+        <h1>Md<br><span class="outline">Asif</span><span class="pop">.</span></h1>
+        <p class="role-line">Social Media Marketer<span class="sep">|</span>Content Creator<span class="sep">|</span>AI Visual Specialist</p>
+        <p class="lead">I make brands <strong>impossible to scroll past</strong> — ad creatives, social content and AI product videos for D2C brands, from the first hook and script to the final post.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="mailto:asifkhan885129@gmail.com">Let’s talk →</a>
+          <a class="btn ghost" href="#work">See the work</a>
+        </div>
       </div>
-    </div>
-    <div class="photo-card">
-      <img src="profile.jpg" alt="Md Asif">
-      <div class="photo-meta">
-        <strong>Md Asif</strong>
-        <span>Paharganj, New Delhi, India</span>
+      <div class="portrait">
+        <div class="frame"><img src="profile.jpg" alt="Portrait of Md Asif"></div>
+        <span class="sticker s1">35+ creatives</span>
+        <span class="sticker s2">15+ AI videos</span>
+        <span class="sticker s3">Paharganj, New Delhi</span>
       </div>
     </div>
   </div>
 
-  <div class="stats" aria-label="Highlights">
-    <div class="stat"><b>35+</b><span>Ad &amp; social creatives shipped</span></div>
-    <div class="stat"><b>15+</b><span>AI product videos created</span></div>
-    <div class="stat"><b>5</b><span>Brands worked with</span></div>
-    <div class="stat"><b>4x</b><span>HubSpot Academy certified</span></div>
+  <!-- BRAND MARQUEE -->
+  <div class="marquee" aria-label="Brands Md Asif has worked with">
+    <div class="marquee-track" aria-hidden="true">
+      <span>Lucien Bags</span><span class="dot">✦</span><span>Noira</span><span class="dot">✦</span><span>Montbold</span><span class="dot">✦</span><span>Hawk Wings</span><span class="dot">✦</span><span>Social-first creative</span><span class="dot">✦</span><span>AI product films</span><span class="dot">✦</span>
+      <span>Lucien Bags</span><span class="dot">✦</span><span>Noira</span><span class="dot">✦</span><span>Montbold</span><span class="dot">✦</span><span>Hawk Wings</span><span class="dot">✦</span><span>Social-first creative</span><span class="dot">✦</span><span>AI product films</span><span class="dot">✦</span>
+    </div>
   </div>
 
-  <section id="work">
-    <h2>What I do</h2>
-    <p class="sub">Social-first creative for brands that need content every week — not just posts, but hooks, scripts, visuals and campaigns built to get attention and action.</p>
-    <div class="grid">
-      <article class="card">
-        <span class="tag">Social Media</span>
-        <h3>Social media strategy &amp; content</h3>
-        <p>Content planning, post and reel ideas, captions, meme marketing and influencer collaborations for Instagram-first brands.</p>
-      </article>
-      <article class="card">
-        <span class="tag">AI Visuals</span>
-        <h3>AI product shoots &amp; films</h3>
-        <p>AI product shoots, AI ad films and short product videos that make a product look premium without a full studio setup.</p>
-      </article>
-      <article class="card">
-        <span class="tag">Creatives</span>
-        <h3>Ad &amp; social creatives</h3>
-        <p>Scroll-stopping ad creatives, reel and UGC scripts, and campaign visuals designed around a clear hook and offer.</p>
-      </article>
+  <div class="wrap">
+    <!-- STATS -->
+    <div class="stats" aria-label="Highlights">
+      <div class="stat"><b>35+</b><span>Ad &amp; social creatives shipped</span></div>
+      <div class="stat"><b>15+</b><span>AI product videos created</span></div>
+      <div class="stat"><b>5</b><span>Brands worked with</span></div>
+      <div class="stat"><b>4x</b><span>HubSpot Academy certified</span></div>
     </div>
-  </section>
 
-  <section id="experience">
-    <h2>Experience</h2>
-    <p class="sub">Hands-on brand work across D2C and B2B, including Lucien Bags, Noira, Montbold and Hawk Wings.</p>
-    <div class="timeline">
-      <article class="item">
-        <div class="when">Currently interning<br>Through January 2027</div>
+    <!-- WORK -->
+    <section id="work">
+      <div class="sec-head">
         <div>
+          <p class="sec-tag">01 · Selected work</p>
+          <h2>What I <span class="hl">create</span></h2>
+        </div>
+        <p class="sec-sub">Six kinds of content I ship for brands every week. Work samples can be shared on request.</p>
+      </div>
+      <div class="tiles">
+        <article class="tile">
+          <div class="tile-art art-reels" aria-hidden="true"><span class="big">Reels<br>that hook</span><span class="phone"></span></div>
+          <div class="tile-body">
+            <h3>Reels &amp; short-form video</h3>
+            <p>Hook-first reel concepts and scripts built for the first two seconds — the part that decides whether anyone watches.</p>
+            <div class="tile-meta"><span>Scripts</span><span>Hooks</span><span>Trends</span></div>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-art art-ai" aria-hidden="true"><span class="big">AI product<br>films</span><span class="ring"></span></div>
+          <div class="tile-body">
+            <h3>AI product shoots &amp; films</h3>
+            <p>Premium-looking AI product shoots and ad films — studio energy without the studio setup.</p>
+            <div class="tile-meta"><span>AI visuals</span><span>Product ads</span></div>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-art art-ads" aria-hidden="true"><span class="big">Ad creatives</span><span class="burst">STOP<br>THE<br>SCROLL</span></div>
+          <div class="tile-body">
+            <h3>Ad &amp; social creatives</h3>
+            <p>Scroll-stopping creatives designed around one clear hook and one clear offer. 35+ shipped so far.</p>
+            <div class="tile-meta"><span>Meta ads</span><span>Carousels</span><span>Offers</span></div>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-art art-social" aria-hidden="true"><span class="cardlet c1"></span><span class="cardlet c2"></span><span class="big">Social<br>content</span></div>
+          <div class="tile-body">
+            <h3>Social media content</h3>
+            <p>Content calendars, post ideas and captions that keep a brand’s feed active, on-brand and worth following.</p>
+            <div class="tile-meta"><span>Strategy</span><span>Calendars</span><span>Captions</span></div>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-art art-meme" aria-hidden="true"><span class="big">Meme<br>marketing</span><span class="bubble">relatable &gt; polished</span></div>
+          <div class="tile-body">
+            <h3>Meme marketing</h3>
+            <p>Shareable, relatable meme content that makes a brand feel human — and gets sent to friends.</p>
+            <div class="tile-meta"><span>Memes</span><span>Engagement</span></div>
+          </div>
+        </article>
+        <article class="tile">
+          <div class="tile-art art-ugc" aria-hidden="true"><span class="rec">REC</span><span class="big">UGC<br>scripts</span></div>
+          <div class="tile-body">
+            <h3>UGC &amp; creator content</h3>
+            <p>UGC scripts and influencer collaboration content that sounds like a real customer, not an advertisement.</p>
+            <div class="tile-meta"><span>UGC</span><span>Influencers</span><span>Collabs</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="sec-head">
+        <div>
+          <p class="sec-tag">02 · Services</p>
+          <h2>How I can <span class="hl">help</span></h2>
+        </div>
+        <p class="sec-sub">One person for strategy, creative production and AI-assisted speed.</p>
+      </div>
+      <div class="svc">
+        <div class="svc-row">
+          <span class="svc-num">/ 01</span>
+          <h3>Social media marketing</h3>
+          <p>Strategy, content planning and day-to-day social content for Instagram-first brands.</p>
+        </div>
+        <div class="svc-row">
+          <span class="svc-num">/ 02</span>
+          <h3>AI visuals &amp; video</h3>
+          <p>AI product shoots, AI ad films and short product videos that make products look premium.</p>
+        </div>
+        <div class="svc-row">
+          <span class="svc-num">/ 03</span>
+          <h3>Ad creatives</h3>
+          <p>Performance-minded creatives with a clear hook, a clear offer and a clear next step.</p>
+        </div>
+        <div class="svc-row">
+          <span class="svc-num">/ 04</span>
+          <h3>Content &amp; scripts</h3>
+          <p>Reel and UGC scripts, meme marketing and influencer collaboration content.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process">
+      <div class="sec-head">
+        <div>
+          <p class="sec-tag">03 · Process</p>
+          <h2>From brief to <span class="hl">posted</span></h2>
+        </div>
+      </div>
+      <div class="process">
+        <div class="step"><span class="n">1</span><h3>Understand the brand</h3><p>Product, audience and offer first — creative decisions come after.</p></div>
+        <div class="step"><span class="n">2</span><h3>Find the hook</h3><p>Angles, hooks and scripts written for the first two seconds.</p></div>
+        <div class="step"><span class="n">3</span><h3>Create fast</h3><p>AI visuals, creatives and video produced at social-media speed.</p></div>
+        <div class="step"><span class="n">4</span><h3>Post &amp; learn</h3><p>Ship, watch what people respond to, and make the next one sharper.</p></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="sec-head">
+        <div>
+          <p class="sec-tag">04 · Experience</p>
+          <h2>Where I’ve <span class="hl">worked</span></h2>
+        </div>
+        <p class="sec-sub">Hands-on brand work across D2C and B2B — 5 brands in total.</p>
+      </div>
+      <div class="exp">
+        <article class="job featured">
+          <span class="when">Currently interning · Through January 2027</span>
           <h3>Social Media Marketing Intern — Lucien Bags</h3>
           <p>Creating social content, ad creatives and AI product shoots/films for a D2C bags brand, and supporting day-to-day e-commerce and campaign work.</p>
-        </div>
-      </article>
-      <article class="item">
-        <div class="when">6 months freelance</div>
+        </article>
+        <article class="job">
+          <span class="when">6 months freelance</span>
+          <h3>Freelance Content &amp; AI Visuals</h3>
+          <p>Social content, ad creatives and AI visuals for Montbold and Hawk Wings, delivered as ready-to-post creative.</p>
+        </article>
+      </div>
+      <div class="brands" aria-label="Brands worked with">
+        <span>Lucien Bags</span><span>Noira</span><span>Montbold</span><span>Hawk Wings</span><span class="more">+ 1 more brand</span>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="sec-head">
         <div>
-          <h3>Freelance Content &amp; AI Visuals — Montbold and Hawk Wings</h3>
-          <p>Social content, ad creatives and AI visuals for product brands, delivered as ready-to-post creative.</p>
+          <p class="sec-tag">05 · Skills</p>
+          <h2>The <span class="hl">toolkit</span></h2>
         </div>
-      </article>
-    </div>
-  </section>
+      </div>
+      <div class="chips">
+        <span class="chip">Social media strategy</span>
+        <span class="chip">Ad creatives</span>
+        <span class="chip">AI product shoots</span>
+        <span class="chip">AI video &amp; films</span>
+        <span class="chip">Reel &amp; UGC scripts</span>
+        <span class="chip">Meme marketing</span>
+        <span class="chip">Influencer collaborations</span>
+        <span class="chip">E-commerce operations</span>
+        <span class="chip">Performance marketing</span>
+        <span class="chip">Canva designing</span>
+      </div>
+    </section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <p class="sub">The mix I bring to a marketing team: strategy, creative production and AI-assisted speed.</p>
-    <div class="chips">
-      <span class="chip">Social media strategy</span>
-      <span class="chip">Ad creatives</span>
-      <span class="chip">AI product shoots</span>
-      <span class="chip">AI video &amp; films</span>
-      <span class="chip">Reel &amp; UGC scripts</span>
-      <span class="chip">Meme marketing</span>
-      <span class="chip">Influencer collaborations</span>
-      <span class="chip">E-commerce operations</span>
-      <span class="chip">Performance marketing</span>
-      <span class="chip">Canva designing</span>
-    </div>
-  </section>
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="sec-head">
+        <div>
+          <p class="sec-tag">06 · Education</p>
+          <h2>Learning, <span class="hl">certified</span></h2>
+        </div>
+      </div>
+      <div class="edu">
+        <article class="edu-card">
+          <span class="tag">Education</span>
+          <h3>Masters in Digital Marketing</h3>
+          <p>Digital marketing training covering social media, content and performance marketing.</p>
+        </article>
+        <article class="edu-card">
+          <span class="tag">Currently pursuing</span>
+          <h3>B.Com (Program) — SOL</h3>
+          <p>Currently pursuing B.Com (Program) from SOL, School of Open Learning.</p>
+        </article>
+        <article class="edu-card">
+          <span class="tag">Certifications</span>
+          <h3>4x HubSpot Academy certified</h3>
+          <p>Certified across content marketing, social media, email marketing and SEO.</p>
+        </article>
+      </div>
+    </section>
 
-  <section id="education">
-    <h2>Education &amp; certifications</h2>
-    <div class="grid">
-      <article class="card">
-        <span class="tag">Education</span>
-        <h3>Masters in Digital Marketing</h3>
-        <p>Digital marketing training covering social media, content and performance marketing.</p>
-      </article>
-      <article class="card">
-        <span class="tag">Currently pursuing</span>
-        <h3>B.Com (Program) — SOL</h3>
-        <p>Currently pursuing B.Com (Program) from SOL, School of Open Learning.</p>
-      </article>
-      <article class="card">
-        <span class="tag">Certifications</span>
-        <h3>4x HubSpot Academy certified</h3>
-        <p>Certified across content marketing, social media, email marketing and SEO.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="contact">
-      <h2>Let’s build content people remember.</h2>
-      <p>I am looking for full-time Social Media Marketing, Content Creator and AI Visual roles in Delhi or remote-India. Work samples and portfolio can be shared on request.</p>
-      <div class="cta">
+    <!-- CONTACT -->
+    <div class="contact" id="contact">
+      <p class="sec-tag">07 · Contact</p>
+      <h2>Let’s make content people remember.</h2>
+      <p>I’m looking for full-time Social Media Marketing, Content Creator and AI Visual roles in Delhi or remote-India. Based in Paharganj, New Delhi. Work samples can be shared on request.</p>
+      <div class="cta-row">
         <a class="btn primary" href="mailto:asifkhan885129@gmail.com">asifkhan885129@gmail.com</a>
         <a class="btn ghost" href="tel:+918851292202">+91 88512 92202</a>
       </div>
     </div>
-  </section>
-</main>
 
-<footer>
-  <div class="wrap">© Md Asif · Social Media Marketing · Content Creation · AI Visuals · New Delhi, India</div>
-</footer>
+    <footer>
+      <span>© Md Asif · Social Media Marketing · Content Creation · AI Visuals</span>
+      <span>Paharganj, New Delhi, India · <a href="#top">Back to top ↑</a></span>
+    </footer>
+  </div>
+</main>
 </body>
 </html>
