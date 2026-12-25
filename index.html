@@ -3,502 +3,488 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Md Asif — Social Media Marketer, Content Creator &amp; AI Visual Specialist</title>
-<meta name="description" content="Md Asif is a Delhi-based Social Media Marketer, Content Creator and AI Visual Specialist creating ad creatives, social content and AI product videos for D2C brands. Open to full-time roles in Delhi or remote-India.">
+<title>Md Asif — Social Media Marketer | Content Creator | AI Visual Specialist</title>
+<meta name="description" content="Md Asif is a Delhi-based social media marketer, content creator and AI visual specialist. Currently interning at Lucien Bags through January 2027. Open to full-time roles.">
+<script>document.documentElement.classList.add('js');</script>
 <style>
   :root{
-    --paper:#fff4e3; --paper2:#ffe9c9; --ink:#181209; --ink-soft:#4a3d2a;
-    --coral:#ff4b1f; --coral-dark:#c62f08; --lime:#c6f24e; --violet:#6c3df4;
-    --pink:#ffb3d1; --sky:#a8dcff; --card:#fffaf0; --line:#181209;
-    --radius:22px; --shadow:8px 8px 0 var(--ink);
+    --paper:#faf9f5;
+    --paper-2:#f2efe7;
+    --ink:#16140f;
+    --ink-soft:#4c473c;
+    --line:#d8d2c4;
+    --accent:#9a3412;
+    --accent-soft:#f3e2d8;
+    --serif:Georgia,'Times New Roman',Times,serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    --max:1180px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
-    background:
-      radial-gradient(560px 380px at 92% -60px,rgba(255,75,31,.20),transparent 65%),
-      radial-gradient(520px 360px at -120px 340px,rgba(108,61,244,.16),transparent 65%),
-      var(--paper);
-    color:var(--ink);line-height:1.55;overflow-x:hidden;
-  }
-  ::selection{background:var(--lime);color:var(--ink)}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img,video{display:block;max-width:100%}
   a{color:inherit}
-  img{max-width:100%}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-  :focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:6px}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+  ::selection{background:var(--accent);color:#fff}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .label{font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+  .rule{border:0;border-top:1px solid var(--line)}
 
-  /* ---------- header ---------- */
-  header{position:sticky;top:0;z-index:50;background:rgba(255,244,227,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--line)}
-  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-  .brand{font-weight:900;letter-spacing:.04em;font-size:1.05rem;text-decoration:none;text-transform:uppercase}
-  .brand em{font-style:normal;background:var(--coral);color:#fff;padding:2px 9px;border-radius:999px}
-  .links{display:none;gap:26px}
-  .links a{text-decoration:none;font-weight:650;color:var(--ink-soft)}
-  .links a:hover{color:var(--coral-dark);text-decoration:underline;text-underline-offset:5px}
-  .nav-cta{text-decoration:none;font-weight:800;background:var(--ink);color:var(--paper);padding:10px 18px;border-radius:999px;border:2px solid var(--ink);transition:transform .18s ease,background .18s ease}
-  .nav-cta:hover{background:var(--coral);transform:translateY(-2px)}
+  /* ---------- nav ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,249,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+  .brand{font-family:var(--serif);font-size:1.3rem;font-weight:700;letter-spacing:.01em;text-decoration:none}
+  .brand em{color:var(--accent);font-style:normal}
+  .nav-links{display:none;gap:30px;list-style:none}
+  .nav-links a{text-decoration:none;font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);transition:color .25s}
+  .nav-links a:hover{color:var(--accent)}
+  .hire-btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:12px 22px;border-radius:999px;transition:background .25s,transform .25s}
+  .hire-btn:hover{background:var(--accent);transform:translateY(-2px)}
 
   /* ---------- hero ---------- */
-  .hero{padding:52px 0 30px;position:relative}
-  .kicker{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;background:var(--lime);border:2px solid var(--line);border-radius:999px;padding:7px 15px;box-shadow:4px 4px 0 var(--ink)}
-  .kicker::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--coral);border:2px solid var(--ink)}
-  h1{font-size:clamp(3.4rem,13vw,8.2rem);line-height:.92;letter-spacing:-.035em;font-weight:900;text-transform:uppercase;margin:26px 0 6px}
-  h1 .outline{color:transparent;-webkit-text-stroke:2.5px var(--ink)}
-  h1 .pop{color:var(--coral)}
-  .role-line{font-size:clamp(1.02rem,3.4vw,1.45rem);font-weight:800;margin:14px 0 16px}
-  .role-line .sep{color:var(--coral);padding:0 4px}
-  .lead{font-size:1.08rem;color:var(--ink-soft);max-width:600px;margin-bottom:28px}
-  .lead strong{color:var(--ink)}
-  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-  .btn{display:inline-block;text-decoration:none;font-weight:850;padding:15px 26px;border-radius:999px;border:2px solid var(--line);transition:transform .18s ease,box-shadow .18s ease}
-  .btn.primary{background:var(--coral);color:#fff;box-shadow:5px 5px 0 var(--ink)}
-  .btn.primary:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
-  .btn.ghost{background:var(--card);box-shadow:5px 5px 0 var(--ink)}
-  .btn.ghost:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
-  .hero-grid{display:grid;gap:40px}
-  .portrait{position:relative;max-width:420px;margin:0 auto;width:100%}
-  .portrait .frame{border:2.5px solid var(--line);border-radius:210px 210px 26px 26px;overflow:hidden;box-shadow:var(--shadow);background:var(--pink)}
-  .portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
-  .sticker{position:absolute;font-weight:900;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;border:2px solid var(--line);border-radius:999px;padding:8px 15px;box-shadow:4px 4px 0 var(--ink);white-space:nowrap}
-  .sticker.s1{top:34px;left:-14px;background:var(--lime);transform:rotate(-7deg)}
-  .sticker.s2{bottom:96px;right:-14px;background:var(--sky);transform:rotate(5deg)}
-  .sticker.s3{bottom:-16px;left:26px;background:var(--ink);color:var(--paper);transform:rotate(-3deg)}
-  @keyframes floaty{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-7deg) translateY(-7px)}}
-  .sticker.s1{animation:floaty 4.5s ease-in-out infinite}
+  .hero{padding:64px 0 56px}
+  .hero-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+  .hero-top p{font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft)}
+  .hero-top .dot{color:var(--accent)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.4rem,13vw,8.5rem);line-height:.98;letter-spacing:-.015em;margin:38px 0 8px}
+  h1 .italic{font-style:italic;color:var(--accent)}
+  .hero-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+  .hero-line>span{display:block}
+  .js .hero-line>span{transform:translateY(112%);animation:rise 1s cubic-bezier(.19,1,.22,1) forwards}
+  .js .hero-line:nth-child(2)>span{animation-delay:.14s}
+  .js .hero-line:nth-child(3)>span{animation-delay:.28s}
+  @keyframes rise{to{transform:translateY(0)}}
+  .hero-grid{display:grid;gap:36px;margin-top:36px}
+  .hero-copy p.lede{font-family:var(--serif);font-size:clamp(1.25rem,3.4vw,1.7rem);line-height:1.45;color:var(--ink)}
+  .hero-copy p.role{margin-top:18px;font-size:.85rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+  .btn{display:inline-block;text-decoration:none;font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:15px 28px;border-radius:999px;transition:background .25s,color .25s,transform .25s,border-color .25s}
+  .btn-solid{background:var(--accent);color:#fff}
+  .btn-solid:hover{background:var(--ink);transform:translateY(-2px)}
+  .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+  .hero-figure{position:relative}
+  .hero-figure .frame{overflow:hidden;border-radius:4px}
+  .hero-figure img{width:100%;aspect-ratio:4/5;object-fit:cover;will-change:transform}
+  .hero-figure figcaption{display:flex;justify-content:space-between;gap:12px;padding:12px 2px 0;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft)}
+  .hero-figure figcaption b{color:var(--accent)}
 
   /* ---------- marquee ---------- */
-  .marquee{margin:44px 0 0;background:var(--ink);color:var(--paper);border-top:2px solid var(--line);border-bottom:2px solid var(--line);overflow:hidden;transform:rotate(-1.1deg) scale(1.02)}
-  .marquee-track{display:flex;width:max-content;animation:scroll 26s linear infinite;padding:13px 0}
-  .marquee-track span{font-weight:900;text-transform:uppercase;letter-spacing:.1em;font-size:.95rem;padding:0 22px;white-space:nowrap}
-  .marquee-track .dot{color:var(--coral);padding:0}
-  @keyframes scroll{to{transform:translateX(-50%)}}
+  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:16px 0;background:var(--paper-2)}
+  .marquee-track{display:flex;width:max-content;animation:scroll-x 30s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .marquee-track span{font-family:var(--serif);font-style:italic;font-size:1.35rem;white-space:nowrap;padding:0 26px;color:var(--ink)}
+  .marquee-track i{color:var(--accent);font-style:normal;align-self:center}
+  @keyframes scroll-x{to{transform:translateX(-50%)}}
 
   /* ---------- stats ---------- */
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:52px 0 8px}
-  .stat{border:2px solid var(--line);border-radius:var(--radius);padding:24px 22px;box-shadow:6px 6px 0 var(--ink);transition:transform .18s ease}
-  .stat:hover{transform:translateY(-4px) rotate(-.6deg)}
-  .stat:nth-child(1){background:var(--lime)}
-  .stat:nth-child(2){background:var(--pink)}
-  .stat:nth-child(3){background:var(--sky)}
-  .stat:nth-child(4){background:var(--paper2)}
-  .stat b{display:block;font-size:clamp(2.3rem,6vw,3.4rem);line-height:1;font-weight:900;letter-spacing:-.03em}
-  .stat span{font-weight:700;color:var(--ink-soft);font-size:.95rem}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr)}
+  .stat{padding:34px 10px 30px;border-bottom:1px solid var(--line)}
+  .stat b{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,8vw,4.2rem);line-height:1;display:block}
+  .stat b .suffix{color:var(--accent)}
+  .stat span{display:block;margin-top:10px;font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
 
   /* ---------- sections ---------- */
-  section{padding:64px 0 8px}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
-  .sec-tag{font-weight:900;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-dark)}
-  h2{font-size:clamp(2rem,6.5vw,3.5rem);line-height:1.02;letter-spacing:-.03em;font-weight:900;text-transform:uppercase;margin-top:8px}
-  h2 .hl{background:linear-gradient(transparent 58%,var(--lime) 58%)}
-  .sec-sub{color:var(--ink-soft);max-width:520px;font-size:1.02rem}
+  section{padding:76px 0 8px}
+  .sec-head{display:grid;gap:14px;padding-bottom:26px;border-bottom:2px solid var(--ink);margin-bottom:40px}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,7vw,4rem);line-height:1.05;letter-spacing:-.01em}
+  .sec-head h2 em{font-style:italic;color:var(--accent)}
+  .sec-sub{color:var(--ink-soft);max-width:52ch;font-size:1.02rem}
 
-
-  /* ---------- real work gallery ---------- */
-  .gallery{display:grid;gap:18px;grid-template-columns:repeat(2,1fr)}
-  .g-item{border:2.5px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);box-shadow:6px 6px 0 var(--ink)}
-  .g-item img,.g-item video{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
+  /* ---------- gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 18px}
+  .g-item .media{overflow:hidden;border-radius:4px;background:var(--paper-2)}
+  .g-item img,.g-item video{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .7s cubic-bezier(.19,1,.22,1)}
+  .g-item:hover img,.g-item:hover video{transform:scale(1.06)}
   .g-item.wide{grid-column:span 2}
   .g-item.wide img{aspect-ratio:16/8}
-  .g-item figcaption{padding:12px 16px;font-weight:800;font-size:.92rem;border-top:2.5px solid var(--line);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-  .g-item figcaption span{font-weight:700;color:var(--ink-soft);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
-  @media(min-width:760px){.gallery{grid-template-columns:repeat(4,1fr)}.g-item.wide{grid-column:span 2}}
-
-  /* ---------- work tiles ---------- */
-  .tiles{display:grid;gap:18px}
-  .tile{border:2.5px solid var(--line);border-radius:26px;overflow:hidden;background:var(--card);box-shadow:7px 7px 0 var(--ink);transition:transform .2s ease,box-shadow .2s ease}
-  .tile:hover{transform:translate(-3px,-3px);box-shadow:11px 11px 0 var(--ink)}
-  .tile-art{height:190px;position:relative;overflow:hidden;border-bottom:2.5px solid var(--line)}
-  .tile-art .big{position:absolute;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
-  .tile-body{padding:22px}
-  .tile-body h3{font-size:1.22rem;margin-bottom:7px}
-  .tile-body p{color:var(--ink-soft);font-size:.98rem}
-  .tile-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
-  .tile-meta span{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--line);border-radius:999px;padding:4px 11px;background:var(--paper)}
-  .art-reels{background:linear-gradient(135deg,#ff4b1f,#ff8a3d)}
-  .art-reels .phone{position:absolute;right:26px;top:20px;width:82px;height:150px;border:3px solid var(--ink);border-radius:16px;background:linear-gradient(180deg,#ffd84d,#ff4b1f);box-shadow:6px 6px 0 rgba(24,18,9,.85)}
-  .art-reels .phone::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:1.7rem;color:#fff;text-shadow:2px 2px 0 var(--ink)}
-  .art-reels .big{left:22px;bottom:20px;color:#fff;font-size:2rem;text-shadow:3px 3px 0 var(--ink)}
-  .art-ai{background:radial-gradient(circle at 78% 22%,#ffe66e 0 52px,transparent 53px),linear-gradient(140deg,#6c3df4,#2a1660)}
-  .art-ai .big{left:22px;top:24px;color:#fff;font-size:2rem}
-  .art-ai .ring{position:absolute;right:34px;bottom:-42px;width:150px;height:150px;border:14px solid var(--lime);border-radius:50%}
-  .art-ads{background:repeating-linear-gradient(-45deg,#c6f24e 0 26px,#b4e63a 26px 52px)}
-  .art-ads .big{left:22px;bottom:20px;font-size:2rem;background:var(--ink);color:var(--lime);padding:4px 14px;transform:rotate(-2deg)}
-  .art-ads .burst{position:absolute;right:30px;top:24px;width:88px;height:88px;background:var(--coral);border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;transform:rotate(10deg);text-align:center;font-size:.8rem;line-height:1.1}
-  .art-social{background:linear-gradient(150deg,#ffb3d1,#ff7ab0)}
-  .art-social .cardlet{position:absolute;width:118px;height:118px;border:2.5px solid var(--ink);border-radius:18px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
-  .art-social .c1{right:96px;top:26px;transform:rotate(-8deg)}
-  .art-social .c2{right:26px;top:52px;transform:rotate(7deg);background:var(--sky)}
-  .art-social .big{left:22px;bottom:20px;font-size:1.9rem;color:var(--ink)}
-  .art-meme{background:linear-gradient(135deg,#a8dcff,#5aa9e6)}
-  .art-meme .big{left:22px;top:22px;font-size:2rem;color:#fff;text-shadow:3px 3px 0 var(--ink)}
-  .art-meme .bubble{position:absolute;right:26px;bottom:24px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:10px 16px;font-weight:900;box-shadow:5px 5px 0 var(--ink)}
-  .art-meme .bubble::after{content:"";position:absolute;left:22px;bottom:-11px;width:16px;height:16px;background:#fff;border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
-  .art-ugc{background:linear-gradient(150deg,#181209,#3a2c14)}
-  .art-ugc .big{left:22px;bottom:20px;color:var(--lime);font-size:2rem}
-  .art-ugc .rec{position:absolute;right:26px;top:24px;color:#fff;font-weight:900;letter-spacing:.12em;display:flex;align-items:center;gap:8px}
-  .art-ugc .rec::before{content:"";width:13px;height:13px;border-radius:50%;background:var(--coral);border:2px solid #fff}
+  .g-item figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 2px 0;border-top:1px solid var(--line);margin-top:12px}
+  .g-item figcaption b{font-family:var(--serif);font-weight:400;font-size:1.05rem}
+  .g-item figcaption span{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);align-self:center}
 
   /* ---------- services / process ---------- */
-  .svc{display:grid;gap:0;border:2.5px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);background:var(--card)}
-  .svc-row{display:grid;gap:6px;padding:24px;border-bottom:2px solid var(--line);transition:background .18s ease}
-  .svc-row:last-child{border-bottom:none}
-  .svc-row:hover{background:var(--paper2)}
-  .svc-num{font-weight:900;color:var(--coral-dark);font-size:.9rem;letter-spacing:.12em}
-  .svc-row h3{font-size:1.25rem}
-  .svc-row p{color:var(--ink-soft);max-width:640px}
-  .process{display:grid;gap:16px}
-  .step{border:2px solid var(--line);border-radius:var(--radius);padding:24px;background:var(--card);box-shadow:6px 6px 0 var(--ink);position:relative}
-  .step .n{font-size:2.6rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:2px var(--coral)}
-  .step h3{margin:12px 0 6px;font-size:1.12rem}
-  .step p{color:var(--ink-soft);font-size:.97rem}
+  .rows{border-top:1px solid var(--line)}
+  .row{display:grid;gap:6px;padding:28px 4px;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s}
+  .row:hover{background:var(--paper-2);padding-left:16px}
+  .row .num{font-size:.78rem;font-weight:700;letter-spacing:.2em;color:var(--accent)}
+  .row h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,4.5vw,2.1rem);line-height:1.15}
+  .row p{color:var(--ink-soft);max-width:58ch}
+  .steps{display:grid;gap:0}
+  .step{padding:26px 4px;border-bottom:1px solid var(--line)}
+  .step:first-child{border-top:1px solid var(--line)}
+  .step .num{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--accent)}
+  .step h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:6px 0 6px}
+  .step p{color:var(--ink-soft);max-width:52ch}
 
-  /* ---------- experience ---------- */
-  .exp{display:grid;gap:18px}
-  .job{border:2.5px solid var(--line);border-radius:26px;padding:28px;background:var(--card);box-shadow:7px 7px 0 var(--ink)}
-  .job.featured{background:var(--ink);color:var(--paper)}
-  .job .when{display:inline-block;font-weight:900;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:5px 13px;margin-bottom:16px}
-  .job.featured .when{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-  .job h3{font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.15;margin-bottom:9px}
-  .job p{color:var(--ink-soft);max-width:680px}
-  .job.featured p{color:#e8dcc4}
-  .brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-  .brands span{font-weight:850;border:2px solid var(--line);border-radius:999px;padding:8px 17px;background:var(--paper)}
-  .brands span:nth-child(1){background:var(--lime)}
-  .brands span:nth-child(2){background:var(--pink)}
-  .brands span:nth-child(3){background:var(--sky)}
-  .brands span:nth-child(4){background:var(--paper2)}
-  .brands .more{background:var(--ink);color:var(--paper)}
-
-  /* ---------- skills / education ---------- */
-  .chips{display:flex;flex-wrap:wrap;gap:11px}
-  .chip{font-weight:750;border:2px solid var(--line);border-radius:999px;padding:10px 18px;background:var(--card);box-shadow:4px 4px 0 var(--ink);transition:transform .16s ease,background .16s ease}
-  .chip:hover{transform:translateY(-3px) rotate(-1deg);background:var(--lime)}
-  .edu{display:grid;gap:16px}
-  .edu-card{border:2px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:6px 6px 0 var(--ink)}
-  .edu-card:nth-child(1){background:var(--violet);color:#fff}
-  .edu-card:nth-child(1) p{color:#e3d9ff}
-  .edu-card:nth-child(2){background:var(--card)}
-  .edu-card:nth-child(3){background:var(--lime)}
-  .edu-card .tag{font-size:.76rem;font-weight:900;letter-spacing:.15em;text-transform:uppercase;opacity:.85}
-  .edu-card h3{font-size:1.3rem;margin:9px 0 7px;line-height:1.2}
-  .edu-card p{color:var(--ink-soft);font-size:.98rem}
+  /* ---------- experience / skills / education ---------- */
+  .job{padding:8px 0 4px}
+  .job .when{font-size:.76rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+  .job h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,6vw,3rem);line-height:1.12;margin:12px 0}
+  .job p{color:var(--ink-soft);max-width:62ch;font-size:1.05rem}
+  .brands{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+  .brands span{border:1px solid var(--ink);border-radius:999px;padding:9px 20px;font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:background .25s,color .25s}
+  .brands span:hover{background:var(--ink);color:var(--paper)}
+  .brands span.more{border-color:var(--line);color:var(--ink-soft)}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chips span{background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:11px 20px;font-size:.92rem;font-weight:600;transition:background .25s,color .25s,transform .25s}
+  .chips span:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}
+  .edu{display:grid;gap:0}
+  .edu-item{display:grid;gap:4px;padding:26px 4px;border-bottom:1px solid var(--line)}
+  .edu-item:first-child{border-top:1px solid var(--line)}
+  .edu-item h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;line-height:1.2}
+  .edu-item p{color:var(--ink-soft)}
 
   /* ---------- contact ---------- */
-  .contact{margin:72px 0 10px;background:var(--coral);border:2.5px solid var(--line);border-radius:32px;box-shadow:10px 10px 0 var(--ink);padding:44px 28px;color:#fff;position:relative;overflow:hidden}
-  .contact::after{content:"✦";position:absolute;right:18px;top:-28px;font-size:9rem;color:rgba(255,255,255,.22);line-height:1}
-  .contact .sec-tag{color:#ffe2d6}
-  .contact h2{color:#fff;max-width:760px}
-  .contact p{color:#ffe9df;max-width:620px;margin:16px 0 30px;font-size:1.05rem;position:relative;z-index:1}
-  .contact .cta-row{position:relative;z-index:1}
-  .contact .btn.primary{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 rgba(24,18,9,.45)}
-  .contact .btn.ghost{background:#fff;color:var(--ink)}
-  footer{padding:44px 0 48px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--ink-soft);font-weight:650;font-size:.95rem}
-  footer a{font-weight:850}
+  .contact{padding:96px 0 84px;text-align:left}
+  .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,10vw,6rem);line-height:1.02;letter-spacing:-.015em;margin:18px 0 22px}
+  .contact h2 em{font-style:italic;color:var(--accent)}
+  .contact p{color:var(--ink-soft);max-width:54ch;font-size:1.08rem}
+  .contact-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+  .contact-meta{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:14px 40px;flex-wrap:wrap;font-size:.92rem}
+  .contact-meta a{font-weight:700;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px;transition:color .25s}
+  .contact-meta a:hover{color:var(--accent)}
+  footer{border-top:1px solid var(--line);padding:26px 0 110px}
+  .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 
-  /* ---------- responsive ---------- */
+  /* ---------- sticky WhatsApp ---------- */
+  .wa-sticky{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:#128c4a;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;padding:14px 22px;border-radius:999px;box-shadow:0 12px 30px rgba(22,20,15,.28);transition:transform .25s,background .25s}
+  .wa-sticky:hover{background:#0d743c;transform:translateY(-3px)}
+  .wa-sticky svg{width:20px;height:20px;fill:currentColor;flex:none}
+
+  /* ---------- reveal motion ---------- */
+  .js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.19,1,.22,1);transition-delay:var(--d,0s)}
+  .js .reveal.in{opacity:1;transform:none}
+
   @media(min-width:760px){
-    .links{display:flex}
+    .nav-links{display:flex}
+    .hero{padding:88px 0 72px}
+    .hero-grid{grid-template-columns:1.15fr .85fr;align-items:end;gap:56px}
     .stats{grid-template-columns:repeat(4,1fr)}
-    .tiles{grid-template-columns:repeat(2,1fr)}
-    .process{grid-template-columns:repeat(2,1fr)}
-    .edu{grid-template-columns:repeat(3,1fr)}
-    .svc-row{grid-template-columns:90px 1fr 1.4fr;align-items:center;gap:20px}
-    .contact{padding:60px 52px}
-  }
-  @media(min-width:1020px){
-    .hero-grid{grid-template-columns:1.2fr .8fr;align-items:center}
-    .portrait{margin:0 0 0 auto}
-    .tiles{grid-template-columns:repeat(3,1fr)}
-    .process{grid-template-columns:repeat(4,1fr)}
-    .exp{grid-template-columns:1.25fr 1fr}
+    .stat{padding-right:24px}
+    .sec-head{grid-template-columns:1fr auto;align-items:end}
+    .gallery{grid-template-columns:repeat(3,1fr);gap:36px 24px}
+    .g-item.wide{grid-column:span 2}
+    .g-item.offset{margin-top:44px}
+    .row{grid-template-columns:70px 1fr 1.2fr;align-items:baseline;gap:24px}
+    .steps{grid-template-columns:repeat(4,1fr)}
+    .step{border-bottom:0;border-top:1px solid var(--line);padding-right:26px}
+    .edu-item{grid-template-columns:1fr 1fr;align-items:baseline;gap:24px}
   }
   @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *,*::before,*::after{animation:none!important;transition:none!important}
-    .marquee{transform:none}
+    .js .reveal{opacity:1;transform:none}
+    .js .hero-line>span{transform:none}
+    .marquee-track{animation:none;flex-wrap:wrap;width:auto}
   }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="wrap">
-    <nav aria-label="Main">
-      <a class="brand" href="#top">Md <em>Asif</em></a>
-      <div class="links">
-        <a href="#work">Work</a>
-        <a href="#services">Services</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <a class="nav-cta" href="https://wa.me/918851292202?text=Hi%20Asif%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20role." target="_blank" rel="noopener">Hire me</a>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Md Asif<em>.</em></a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
+    <a class="hire-btn" href="https://wa.me/918851292202?text=Hi%20Asif%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20role." target="_blank" rel="noopener">Hire me</a>
   </div>
 </header>
 
 <main id="top">
   <!-- HERO -->
   <div class="wrap hero">
+    <div class="hero-top">
+      <p><span class="dot">●</span>&nbsp; Open to full-time roles</p>
+      <p>Paharganj, New Delhi</p>
+      <p>Portfolio — 2026</p>
+    </div>
+    <h1>
+      <span class="hero-line"><span>Content that</span></span>
+      <span class="hero-line"><span>stops the <span class="italic">scroll.</span></span></span>
+      <span class="hero-line"><span>AI visuals that sell.</span></span>
+    </h1>
     <div class="hero-grid">
-      <div>
-        <span class="kicker">Open to full-time roles · Delhi / Remote-India</span>
-        <h1>Md<br><span class="outline">Asif</span><span class="pop">.</span></h1>
-        <p class="role-line">Social Media Marketer<span class="sep">|</span>Content Creator<span class="sep">|</span>AI Visual Specialist</p>
-        <p class="lead">I make brands <strong>impossible to scroll past</strong> — ad creatives, social content and AI product videos for D2C brands, from the first hook and script to the final post.</p>
-        <div class="cta-row">
-          <a class="btn primary" href="mailto:asifkhan885129@gmail.com">Let’s talk →</a>
-          <a class="btn ghost" href="#work">See the work</a>
+      <div class="hero-copy">
+        <p class="lede">I&rsquo;m Md Asif — I make social content, ad creatives and AI product films for D2C brands, built hook-first so the first two seconds do the selling.</p>
+        <p class="role">Social Media Marketer | Content Creator | AI Visual Specialist</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="https://wa.me/918851292202?text=Hi%20Asif%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20role." target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
         </div>
       </div>
-      <div class="portrait">
-        <div class="frame"><img src="profile.jpg" alt="Portrait of Md Asif"></div>
-        <span class="sticker s1">35+ creatives</span>
-        <span class="sticker s2">15+ AI videos</span>
-        <span class="sticker s3">Paharganj, New Delhi</span>
-      </div>
+      <figure class="hero-figure">
+        <div class="frame"><img id="portrait" src="profile.jpg" alt="Portrait of Md Asif"></div>
+        <figcaption><span>Md Asif</span><b>Delhi, India</b></figcaption>
+      </figure>
     </div>
   </div>
 
-  <!-- BRAND MARQUEE -->
-  <div class="marquee" aria-label="Brands Md Asif has worked with">
+  <!-- MARQUEE -->
+  <div class="marquee" aria-label="Lucien Bags, Noira, social-first creative, AI product films">
     <div class="marquee-track" aria-hidden="true">
-      <span>Lucien Bags</span><span class="dot">✦</span><span>Noira</span><span class="dot">✦</span><span>Social-first creative</span><span class="dot">✦</span><span>AI product films</span><span class="dot">✦</span>
-      <span>Lucien Bags</span><span class="dot">✦</span><span>Noira</span><span class="dot">✦</span><span>Social-first creative</span><span class="dot">✦</span><span>AI product films</span><span class="dot">✦</span>
+      <span>Lucien Bags</span><i>✦</i><span>Noira</span><i>✦</i><span>Social-first creative</span><i>✦</i><span>AI product films</span><i>✦</i>
+      <span>Lucien Bags</span><i>✦</i><span>Noira</span><i>✦</i><span>Social-first creative</span><i>✦</i><span>AI product films</span><i>✦</i>
     </div>
   </div>
 
+  <!-- STATS -->
   <div class="wrap">
-    <!-- STATS -->
-    <div class="stats" aria-label="Highlights">
-      <div class="stat"><b>35+</b><span>Ad &amp; social creatives shipped</span></div>
-      <div class="stat"><b>15+</b><span>AI product videos created</span></div>
-      <div class="stat"><b>3</b><span>Brands worked with</span></div>
-      <div class="stat"><b>4x</b><span>HubSpot Academy certified</span></div>
+    <div class="stats">
+      <div class="stat reveal"><b><span class="count" data-count="35">35</span><span class="suffix">+</span></b><span>Ad &amp; social creatives</span></div>
+      <div class="stat reveal" style="--d:.1s"><b><span class="count" data-count="15">15</span><span class="suffix">+</span></b><span>AI product videos</span></div>
+      <div class="stat reveal" style="--d:.2s"><b><span class="count" data-count="3">3</span></b><span>Brands worked with</span></div>
+      <div class="stat reveal" style="--d:.3s"><b><span class="count" data-count="4">4</span><span class="suffix">x</span></b><span>HubSpot Academy certified</span></div>
     </div>
-
-    <!-- WORK -->
-    <section id="work">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">01 · Selected work</p>
-          <h2>What I <span class="hl">create</span></h2>
-        </div>
-        <p class="sec-sub">Real creatives from my work with Lucien Bags and Noira — straight from my Drive.</p>
-      </div>
-      <div class="tiles">
-        <article class="tile">
-          <div class="tile-art art-reels" aria-hidden="true"><span class="big">Reels<br>that hook</span><span class="phone"></span></div>
-          <div class="tile-body">
-            <h3>Reels &amp; short-form video</h3>
-            <p>Hook-first reel concepts and scripts built for the first two seconds — the part that decides whether anyone watches.</p>
-            <div class="tile-meta"><span>Scripts</span><span>Hooks</span><span>Trends</span></div>
-          </div>
-        </article>
-        <article class="tile">
-          <div class="tile-art art-ai" aria-hidden="true"><span class="big">AI product<br>films</span><span class="ring"></span></div>
-          <div class="tile-body">
-            <h3>AI product shoots &amp; films</h3>
-            <p>Premium-looking AI product shoots and ad films — studio energy without the studio setup.</p>
-            <div class="tile-meta"><span>AI visuals</span><span>Product ads</span></div>
-          </div>
-        </article>
-        <article class="tile">
-          <div class="tile-art art-ads" aria-hidden="true"><span class="big">Ad creatives</span><span class="burst">STOP<br>THE<br>SCROLL</span></div>
-          <div class="tile-body">
-            <h3>Ad &amp; social creatives</h3>
-            <p>Scroll-stopping creatives designed around one clear hook and one clear offer. 35+ shipped so far.</p>
-            <div class="tile-meta"><span>Meta ads</span><span>Carousels</span><span>Offers</span></div>
-          </div>
-        </article>
-        <article class="tile">
-          <div class="tile-art art-social" aria-hidden="true"><span class="cardlet c1"></span><span class="cardlet c2"></span><span class="big">Social<br>content</span></div>
-          <div class="tile-body">
-            <h3>Social media content</h3>
-            <p>Content calendars, post ideas and captions that keep a brand’s feed active, on-brand and worth following.</p>
-            <div class="tile-meta"><span>Strategy</span><span>Calendars</span><span>Captions</span></div>
-          </div>
-        </article>
-        <article class="tile">
-          <div class="tile-art art-meme" aria-hidden="true"><span class="big">Meme<br>marketing</span><span class="bubble">relatable &gt; polished</span></div>
-          <div class="tile-body">
-            <h3>Meme marketing</h3>
-            <p>Shareable, relatable meme content that makes a brand feel human — and gets sent to friends.</p>
-            <div class="tile-meta"><span>Memes</span><span>Engagement</span></div>
-          </div>
-        </article>
-        <article class="tile">
-          <div class="tile-art art-ugc" aria-hidden="true"><span class="rec">REC</span><span class="big">UGC<br>scripts</span></div>
-          <div class="tile-body">
-            <h3>UGC &amp; creator content</h3>
-            <p>UGC scripts and influencer collaboration content that sounds like a real customer, not an advertisement.</p>
-            <div class="tile-meta"><span>UGC</span><span>Influencers</span><span>Collabs</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-
-    <!-- REAL WORK GALLERY -->
-    <section id="gallery">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">Real work</p>
-          <h2>From my <span class="hl">Drive</span></h2>
-        </div>
-        <p class="sec-sub">Actual ad creatives, AI product films and brand pages I have worked on. No mockups.</p>
-      </div>
-      <div class="gallery">
-        <figure class="g-item"><video src="work-video-necklace.mp4" poster="work-video-necklace.jpg" autoplay muted loop playsinline aria-label="AI product film of a gold necklace"></video><figcaption>AI product film <span>Noira</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-static-1.jpg" alt="Lucien Bags Diwali campaign creative with three puffer tote bags" loading="lazy"><figcaption>Diwali campaign <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-puffer.jpg" alt="Lucien Urban Puffer utility shoulder bag ad creative" loading="lazy"><figcaption>Product ad <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><video src="work-video-backpack.mp4" poster="work-video-backpack.jpg" autoplay muted loop playsinline aria-label="AI film of a model presenting a utility backpack"></video><figcaption>AI product film <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-sample.jpg" alt="Noira Initial Heart Charm necklace creative" loading="lazy"><figcaption>Product creative <span>Noira</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-rakhi.jpg" alt="Lucien Lily Sling Bag Rakhi special creative" loading="lazy"><figcaption>Festive creative <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-static-2.jpg" alt="Lucien Urban Puffer utility shoulder bag lifestyle creative" loading="lazy"><figcaption>Lifestyle creative <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><video src="work-video-ai-reel.mp4" poster="work-video-ai-reel.jpg" autoplay muted loop playsinline aria-label="AI generated product reel"></video><figcaption>AI reel <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item wide"><img src="work-noira-banner.jpg" alt="Noira Raksha Bandhan jewellery banner" loading="lazy"><figcaption>Festive banner <span>Noira</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-static-3.jpg" alt="Lucien Christmas creator collaboration creative" loading="lazy"><figcaption>Creator collab <span>Lucien Bags</span></figcaption></figure>
-        <figure class="g-item"><img src="work-lucien-banner.jpg" alt="Lucien Rakshabandhan sale creative with 20 percent off" loading="lazy"><figcaption>Sale creative <span>Lucien Bags</span></figcaption></figure>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section id="services">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">02 · Services</p>
-          <h2>How I can <span class="hl">help</span></h2>
-        </div>
-        <p class="sec-sub">One person for strategy, creative production and AI-assisted speed.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-row">
-          <span class="svc-num">/ 01</span>
-          <h3>Social media marketing</h3>
-          <p>Strategy, content planning and day-to-day social content for Instagram-first brands.</p>
-        </div>
-        <div class="svc-row">
-          <span class="svc-num">/ 02</span>
-          <h3>AI visuals &amp; video</h3>
-          <p>AI product shoots, AI ad films and short product videos that make products look premium.</p>
-        </div>
-        <div class="svc-row">
-          <span class="svc-num">/ 03</span>
-          <h3>Ad creatives</h3>
-          <p>Performance-minded creatives with a clear hook, a clear offer and a clear next step.</p>
-        </div>
-        <div class="svc-row">
-          <span class="svc-num">/ 04</span>
-          <h3>Content &amp; scripts</h3>
-          <p>Reel and UGC scripts, meme marketing and influencer collaboration content.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section id="process">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">03 · Process</p>
-          <h2>From brief to <span class="hl">posted</span></h2>
-        </div>
-      </div>
-      <div class="process">
-        <div class="step"><span class="n">1</span><h3>Understand the brand</h3><p>Product, audience and offer first — creative decisions come after.</p></div>
-        <div class="step"><span class="n">2</span><h3>Find the hook</h3><p>Angles, hooks and scripts written for the first two seconds.</p></div>
-        <div class="step"><span class="n">3</span><h3>Create fast</h3><p>AI visuals, creatives and video produced at social-media speed.</p></div>
-        <div class="step"><span class="n">4</span><h3>Post &amp; learn</h3><p>Ship, watch what people respond to, and make the next one sharper.</p></div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">04 · Experience</p>
-          <h2>Where I’ve <span class="hl">worked</span></h2>
-        </div>
-        <p class="sec-sub">Hands-on brand work across D2C and B2B — 3 brands in total.</p>
-      </div>
-      <div class="exp">
-        <article class="job featured">
-          <span class="when">Currently interning · Through January 2027</span>
-          <h3>Social Media Marketing Intern — Lucien Bags</h3>
-          <p>Creating social content, ad creatives and AI product shoots/films for a D2C bags brand, and supporting day-to-day e-commerce and campaign work.</p>
-        </article>
-      </div>
-      <div class="brands" aria-label="Brands worked with">
-        <span>Lucien Bags</span><span>Noira</span><span class="more">+ 1 more brand</span>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">05 · Skills</p>
-          <h2>The <span class="hl">toolkit</span></h2>
-        </div>
-      </div>
-      <div class="chips">
-        <span class="chip">Social media strategy</span>
-        <span class="chip">Ad creatives</span>
-        <span class="chip">AI product shoots</span>
-        <span class="chip">AI video &amp; films</span>
-        <span class="chip">Reel &amp; UGC scripts</span>
-        <span class="chip">Meme marketing</span>
-        <span class="chip">Influencer collaborations</span>
-        <span class="chip">E-commerce operations</span>
-        <span class="chip">Performance marketing</span>
-        <span class="chip">Canva designing</span>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education">
-      <div class="sec-head">
-        <div>
-          <p class="sec-tag">06 · Education</p>
-          <h2>Learning, <span class="hl">certified</span></h2>
-        </div>
-      </div>
-      <div class="edu">
-        <article class="edu-card">
-          <span class="tag">Education</span>
-          <h3>Masters in Digital Marketing</h3>
-          <p>Digital marketing training covering social media, content and performance marketing.</p>
-        </article>
-        <article class="edu-card">
-          <span class="tag">Currently pursuing</span>
-          <h3>B.Com (Program) — SOL</h3>
-          <p>Currently pursuing B.Com (Program) from SOL, School of Open Learning.</p>
-        </article>
-        <article class="edu-card">
-          <span class="tag">Certifications</span>
-          <h3>4x HubSpot Academy certified</h3>
-          <p>Certified across content marketing, social media, email marketing and SEO.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <div class="contact" id="contact">
-      <p class="sec-tag">07 · Contact</p>
-      <h2>Let’s make content people remember.</h2>
-      <p>I’m looking for full-time Social Media Marketing, Content Creator and AI Visual roles in Delhi or remote-India. Based in Paharganj, New Delhi. Work samples can be shared on request.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="mailto:asifkhan885129@gmail.com">asifkhan885129@gmail.com</a>
-        <a class="btn ghost" href="tel:+918851292202">+91 88512 92202</a>
-      </div>
-    </div>
-
-    <footer>
-      <span>© Md Asif · Social Media Marketing · Content Creation · AI Visuals</span>
-      <span>Paharganj, New Delhi, India · <a href="#top">Back to top ↑</a></span>
-    </footer>
   </div>
+
+  <!-- WORK -->
+  <section id="work" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">01 · Selected work</p>
+        <h2>Real work, <em>no mockups</em></h2>
+      </div>
+      <p class="sec-sub">Actual ad creatives and AI product films from my work with Lucien Bags and Noira.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g-item reveal">
+        <div class="media"><video src="work-video-necklace.mp4" poster="work-video-necklace.jpg" autoplay muted loop playsinline aria-label="AI product film of a gold necklace"></video></div>
+        <figcaption><b>AI product film</b><span>Noira</span></figcaption>
+      </figure>
+      <figure class="g-item offset reveal" style="--d:.1s">
+        <div class="media"><img src="work-lucien-static-1.jpg" alt="Lucien Bags Diwali campaign creative with three puffer tote bags" loading="lazy"></div>
+        <figcaption><b>Diwali campaign</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item reveal" style="--d:.2s">
+        <div class="media"><img src="work-lucien-puffer.jpg" alt="Lucien Urban Puffer utility shoulder bag ad creative" loading="lazy"></div>
+        <figcaption><b>Product ad</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <div class="media"><video src="work-video-backpack.mp4" poster="work-video-backpack.jpg" autoplay muted loop playsinline aria-label="AI film of a model presenting a utility backpack"></video></div>
+        <figcaption><b>AI product film</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item offset reveal" style="--d:.1s">
+        <div class="media"><img src="work-lucien-sample.jpg" alt="Noira Initial Heart Charm necklace creative" loading="lazy"></div>
+        <figcaption><b>Product creative</b><span>Noira</span></figcaption>
+      </figure>
+      <figure class="g-item reveal" style="--d:.2s">
+        <div class="media"><img src="work-lucien-rakhi.jpg" alt="Lucien Lily Sling Bag Rakhi special creative" loading="lazy"></div>
+        <figcaption><b>Festive creative</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item reveal">
+        <div class="media"><img src="work-lucien-static-2.jpg" alt="Lucien Urban Puffer utility shoulder bag lifestyle creative" loading="lazy"></div>
+        <figcaption><b>Lifestyle creative</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item offset reveal" style="--d:.1s">
+        <div class="media"><video src="work-video-ai-reel.mp4" poster="work-video-ai-reel.jpg" autoplay muted loop playsinline aria-label="AI generated product reel"></video></div>
+        <figcaption><b>AI reel</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item reveal" style="--d:.2s">
+        <div class="media"><img src="work-lucien-static-3.jpg" alt="Lucien Christmas creator collaboration creative" loading="lazy"></div>
+        <figcaption><b>Creator collab</b><span>Lucien Bags</span></figcaption>
+      </figure>
+      <figure class="g-item wide reveal">
+        <div class="media"><img src="work-noira-banner.jpg" alt="Noira Raksha Bandhan jewellery banner" loading="lazy"></div>
+        <figcaption><b>Festive banner</b><span>Noira</span></figcaption>
+      </figure>
+      <figure class="g-item reveal" style="--d:.1s">
+        <div class="media"><img src="work-lucien-banner.jpg" alt="Lucien Rakshabandhan sale creative with 20 percent off" loading="lazy"></div>
+        <figcaption><b>Sale creative</b><span>Lucien Bags</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">02 · Services</p>
+        <h2>How I can <em>help</em></h2>
+      </div>
+      <p class="sec-sub">One person for strategy, creative production and AI-assisted speed.</p>
+    </div>
+    <div class="rows">
+      <div class="row reveal"><span class="num">/ 01</span><h3>Social media marketing</h3><p>Strategy, content planning and day-to-day social content for Instagram-first brands — calendars, captions and a feed worth following.</p></div>
+      <div class="row reveal"><span class="num">/ 02</span><h3>AI visuals &amp; video</h3><p>AI product shoots, AI ad films and short product videos that make products look premium — studio energy without the studio setup.</p></div>
+      <div class="row reveal"><span class="num">/ 03</span><h3>Ad &amp; social creatives</h3><p>Scroll-stopping creatives designed around one clear hook and one clear offer. 35+ shipped so far.</p></div>
+      <div class="row reveal"><span class="num">/ 04</span><h3>Reels, UGC &amp; memes</h3><p>Hook-first reel and UGC scripts, influencer collaboration content and shareable meme marketing that makes a brand feel human.</p></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">03 · Process</p>
+        <h2>Brief to <em>posted</em></h2>
+      </div>
+      <p class="sec-sub">A simple loop, run every week.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="num">i.</span><h3>Hook first</h3><p>Every piece starts with the first two seconds — the line or frame that stops the thumb.</p></div>
+      <div class="step reveal" style="--d:.1s"><span class="num">ii.</span><h3>Create fast</h3><p>AI-assisted shoots, films and creatives produced quickly, in the brand&rsquo;s own voice.</p></div>
+      <div class="step reveal" style="--d:.2s"><span class="num">iii.</span><h3>Post &amp; engage</h3><p>Calendars, captions and community replies that keep the feed active and on-brand.</p></div>
+      <div class="step reveal" style="--d:.3s"><span class="num">iv.</span><h3>Learn &amp; repeat</h3><p>What worked gets doubled down; what didn&rsquo;t gets a new hook, not a repeat.</p></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">04 · Experience</p>
+        <h2>Where I&rsquo;ve <em>worked</em></h2>
+      </div>
+      <p class="sec-sub">Hands-on brand work across D2C and B2B — 3 brands in total.</p>
+    </div>
+    <article class="job reveal">
+      <p class="when">Currently interning · Through January 2027</p>
+      <h3>Social Media Marketing Intern — Lucien Bags</h3>
+      <p>Creating social content, ad creatives and AI product shoots/films for a D2C bags brand, and supporting day-to-day e-commerce and campaign work.</p>
+    </article>
+    <div class="brands reveal" aria-label="Brands worked with">
+      <span>Lucien Bags</span><span>Noira</span><span class="more">+ 1 more brand</span>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">05 · Skills</p>
+        <h2>The <em>toolkit</em></h2>
+      </div>
+      <p class="sec-sub">Everything needed to run a brand&rsquo;s social presence end to end.</p>
+    </div>
+    <div class="chips reveal">
+      <span>Social Media Strategy</span>
+      <span>Ad Creatives</span>
+      <span>AI Product Shoots</span>
+      <span>AI Video/Films</span>
+      <span>Reel Scripts</span>
+      <span>UGC Scripts</span>
+      <span>Meme Marketing</span>
+      <span>Influencer Collabs</span>
+      <span>E-commerce Ops</span>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="label">06 · Education</p>
+        <h2>Still <em>learning</em></h2>
+      </div>
+      <p class="sec-sub">Marketing training plus a degree in progress.</p>
+    </div>
+    <div class="edu">
+      <div class="edu-item reveal"><h3>Masters in Digital Marketing</h3><p>Digital marketing course covering social media, content and performance fundamentals.</p></div>
+      <div class="edu-item reveal"><h3>B.Com (Program) — Currently Pursuing</h3><p>SOL, School of Open Learning.</p></div>
+      <div class="edu-item reveal"><h3>4x HubSpot Academy Certified</h3><p>Certifications across digital marketing and social media.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap contact">
+    <p class="label reveal">07 · Contact</p>
+    <h2 class="reveal">Let&rsquo;s make content<br>worth <em>stopping for.</em></h2>
+    <p class="reveal">Open to full-time social media and content roles. The fastest way to reach me is WhatsApp — or write to me by email.</p>
+    <div class="contact-links reveal">
+      <a class="btn btn-solid" href="https://wa.me/918851292202?text=Hi%20Asif%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20role." target="_blank" rel="noopener">Hire me on WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:asifkhan885129@gmail.com">Send an email</a>
+    </div>
+    <div class="contact-meta reveal">
+      <span>Email — <a href="mailto:asifkhan885129@gmail.com">asifkhan885129@gmail.com</a></span>
+      <span>Phone — <a href="tel:+918851292202">+91 88512 92202</a></span>
+      <span>Paharganj, New Delhi</span>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Md Asif</span>
+    <span>Social Media Marketer | Content Creator | AI Visual Specialist</span>
+  </div>
+</footer>
+
+<a class="wa-sticky" href="https://wa.me/918851292202?text=Hi%20Asif%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20role." target="_blank" rel="noopener" aria-label="Hire me — chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/></svg>
+  Hire me
+</a>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Scroll reveals */
+  var revealEls = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Count-up stats */
+  var counters = document.querySelectorAll('.count');
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (reduced || isNaN(target)) { el.textContent = target; return; }
+    var duration = 1400, start = null;
+    function tick(now){
+      if (!start) start = now;
+      var p = Math.min((now - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if ('IntersectionObserver' in window && !reduced) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          animateCount(entry.target);
+          cio.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+
+  /* Gentle portrait parallax */
+  var portrait = document.getElementById('portrait');
+  if (portrait && !reduced) {
+    var ticking = false;
+    function onScroll(){
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function(){
+        var y = Math.min(window.scrollY, 700);
+        portrait.style.transform = 'translateY(' + (y * 0.045) + 'px) scale(1.08)';
+        ticking = false;
+      });
+    }
+    portrait.style.transform = 'scale(1.08)';
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+})();
+</script>
 </body>
 </html>
