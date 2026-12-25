@@ -1,864 +1,211 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MD Asif - Digital Marketing Executive Portfolio. Expert in Meta Ads, Google Ads, SEO, and Web Design.">
-  <meta name="keywords" content="Digital Marketing, SEO, Google Ads, Meta Ads, Web Design, MD Asif">
-  <meta name="author" content="MD Asif">
-  <title>MD ASIF | Digital Marketing Executive</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Asif | Social Media Marketer, Content Creator & AI Visual Specialist</title>
+<meta name="description" content="Md Asif is a Delhi-based Social Media Marketer, Content Creator and AI Visual Specialist creating ad creatives, social content and AI product videos for D2C brands.">
+<style>
+  :root{
+    --bg:#0b1020; --panel:#121a33; --panel2:#172242; --text:#f5f7ff; --muted:#b9c2dd;
+    --accent:#ffd84d; --accent2:#6ee7c8; --line:rgba(255,255,255,.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#263a7a 0,transparent 60%),radial-gradient(700px 420px at -10% 20%,#173f3a 0,transparent 55%),var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:18px}
+  .brand{font-weight:800;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  .links{display:flex;gap:20px;flex-wrap:wrap}
+  .links a{color:var(--muted);text-decoration:none;font-size:.95rem}
+  .links a:hover{color:var(--text)}
+  .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center;padding:72px 0 54px}
+  .eyebrow{display:inline-block;color:#111;background:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:20px}
+  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;letter-spacing:-.03em;margin-bottom:18px}
+  h1 .hl{color:var(--accent)}
+  .role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--accent2);font-weight:650;margin-bottom:16px}
+  .lead{color:var(--muted);font-size:1.06rem;max-width:640px;margin-bottom:28px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:12px;border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);color:#111;border-color:transparent}
+  .btn.ghost{background:rgba(255,255,255,.04)}
+  .photo-card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .photo-card img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block;background:#222}
+  .photo-meta{padding:16px 6px 6px}
+  .photo-meta strong{display:block;font-size:1.1rem}
+  .photo-meta span{color:var(--muted);font-size:.95rem}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:10px 0 54px}
+  .stat{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:22px}
+  .stat b{display:block;font-size:2rem;color:var(--accent);line-height:1.1}
+  .stat span{color:var(--muted);font-size:.95rem}
+  section{padding:46px 0}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.02em;margin-bottom:12px}
+  .sub{color:var(--muted);max-width:720px;margin-bottom:28px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .card h3{margin-bottom:8px;font-size:1.08rem}
+  .card p{color:var(--muted);font-size:.97rem}
+  .tag{display:inline-block;color:var(--accent2);font-size:.8rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:10px}
+  .timeline{display:grid;gap:16px}
+  .item{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;grid-template-columns:220px 1fr;gap:22px}
+  .when{color:var(--accent);font-weight:700}
+  .item p{color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{border:1px solid var(--line);background:rgba(255,255,255,.05);padding:9px 14px;border-radius:999px;color:var(--muted);font-size:.94rem}
+  .contact{background:linear-gradient(135deg,#1b2a57,#123a35);border:1px solid var(--line);border-radius:24px;padding:36px}
+  .contact p{color:var(--muted);max-width:680px;margin-bottom:24px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.94rem}
+  @media(max-width:860px){
+    .hero{grid-template-columns:1fr;padding-top:48px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid{grid-template-columns:1fr}
+    .item{grid-template-columns:1fr;gap:8px}
+    .links{display:none}
+  }
+</style>
 </head>
 <body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">MD <span>ASIF</span></div>
+      <div class="links">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
 
-  <!-- ============================
-       NAVIGATION BAR
-  =============================== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo">
-        <span class="logo-bracket">&lt;</span>MA<span class="logo-bracket">/&gt;</span>
-      </a>
-      <ul class="nav-menu" id="nav-menu">
-        <li><a href="#hero" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#education" class="nav-link">Education</a></li>
-        <li><a href="#certificates" class="nav-link">Certificates</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      <!-- Hamburger Menu for Mobile -->
-      <div class="hamburger" id="hamburger" onclick="this.classList.toggle('active'); document.getElementById('nav-menu').classList.toggle('active');">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <span class="eyebrow">Open to full-time roles</span>
+      <h1>Content that stops the scroll. <span class="hl">AI visuals that sell.</span></h1>
+      <p class="role">Social Media Marketer | Content Creator | AI Visual Specialist</p>
+      <p class="lead">I am Md Asif, a Delhi-based social media marketer and AI visual creator. I build ad creatives, social content and AI product videos for D2C brands — from the first hook and script to the final post.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:asifkhan885129@gmail.com">Email me</a>
+        <a class="btn ghost" href="#work">See what I do</a>
       </div>
     </div>
-  </nav>
+    <div class="photo-card">
+      <img src="profile.jpg" alt="Md Asif">
+      <div class="photo-meta">
+        <strong>Md Asif</strong>
+        <span>Paharganj, New Delhi, India</span>
+      </div>
+    </div>
+  </div>
 
-  <!-- ============================
-       HERO SECTION
-  =============================== -->
-  <section class="hero" id="hero">
-    <!-- Animated Background Elements -->
-    <div class="hero-bg-elements">
-      <div class="floating-shape shape-1"></div>
-      <div class="floating-shape shape-2"></div>
-      <div class="floating-shape shape-3"></div>
-      <div class="floating-shape shape-4"></div>
-      <div class="floating-shape shape-5"></div>
-    </div>
-    <div class="hero-container">
-      <div class="hero-content">
-        <div class="hero-greeting">
-          <span class="greeting-line"></span>
-          <span class="greeting-text">Hello, I'm</span>
-        </div>
-        <h1 class="hero-name">MD ASIF</h1>
-        <div class="hero-title-wrapper">
-          <h2 class="hero-title">Digital Marketing Executive</h2>
-        </div>
-        <p class="hero-description">
-          Entry-level Digital Marketing professional with strong foundational expertise in
-          <span class="highlight">Meta Ads</span>, <span class="highlight">Google Ads</span>,
-          and <span class="highlight">Search Engine Optimization (SEO)</span>. Skilled in campaign setup,
-          audience targeting, keyword research, and performance analysis. Adept at using data-driven
-          strategies to improve CTR, CPC, and conversion rates.
-        </p>
-        <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary">
-            <span>Get In Touch</span>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="#experience" class="btn btn-secondary">
-            <span>View My Work</span>
-          </a>
-        </div>
-        <!-- Hero Stats -->
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-number">5+</span>
-            <span class="stat-label">Core Skills</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">5+</span>
-            <span class="stat-label">Certificates</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">90%+</span>
-            <span class="stat-label">SEO Score</span>
-          </div>
-        </div>
-      </div>
-      <!-- Hero Visual -->
-      <div class="hero-visual">
-    <div class="hero-avatar-wrapper">
-        <div class="avatar-ring"></div>
-        <div class="hero-avatar">
-            <img src="profile.jpg" alt="MD Asif">
-</div>
-          <!-- Floating Badges -->
-          <div class="floating-badge badge-1">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-            <span>SEO</span>
-          </div>
-          <div class="floating-badge badge-2">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-            <span>Ads</span>
-          </div>
-          <div class="floating-badge badge-3">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            <span>Web</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- Scroll Indicator -->
-    <div class="scroll-indicator">
-      <div class="scroll-mouse">
-        <div class="scroll-dot"></div>
-      </div>
-      <span>Scroll Down</span>
+  <div class="stats" aria-label="Highlights">
+    <div class="stat"><b>35+</b><span>Ad &amp; social creatives shipped</span></div>
+    <div class="stat"><b>15+</b><span>AI product videos created</span></div>
+    <div class="stat"><b>5</b><span>Brands worked with</span></div>
+    <div class="stat"><b>4x</b><span>HubSpot Academy certified</span></div>
+  </div>
+
+  <section id="work">
+    <h2>What I do</h2>
+    <p class="sub">Social-first creative for brands that need content every week — not just posts, but hooks, scripts, visuals and campaigns built to get attention and action.</p>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Social Media</span>
+        <h3>Social media strategy &amp; content</h3>
+        <p>Content planning, post and reel ideas, captions, meme marketing and influencer collaborations for Instagram-first brands.</p>
+      </article>
+      <article class="card">
+        <span class="tag">AI Visuals</span>
+        <h3>AI product shoots &amp; films</h3>
+        <p>AI product shoots, AI ad films and short product videos that make a product look premium without a full studio setup.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Creatives</span>
+        <h3>Ad &amp; social creatives</h3>
+        <p>Scroll-stopping ad creatives, reel and UGC scripts, and campaign visuals designed around a clear hook and offer.</p>
+      </article>
     </div>
   </section>
 
-  <!-- ============================
-       ABOUT SECTION
-  =============================== -->
-  <section class="about section" id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Get To Know Me</span>
-        <h2 class="section-title">About Me</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="about-grid">
-        <!-- About Image / Visual Side -->
-        <div class="about-visual">
-          <div class="about-card-stack">
-            <div class="about-info-card card-top">
-              <div class="info-card-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-              </div>
-              <h4>Data-Driven</h4>
-              <p>Strategies based on analytics, metrics, and real performance data to optimize every campaign for maximum ROI.</p>
-            </div>
-            <div class="about-info-card card-bottom">
-              <div class="info-card-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-              </div>
-              <h4>Multi-Platform</h4>
-              <p>Proficient across Google, Meta, YouTube, and Email platforms, delivering cohesive marketing strategies.</p>
-            </div>
-          </div>
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">Hands-on brand work across D2C and B2B, including Lucien Bags, Noira, Montbold and Hawk Wings.</p>
+    <div class="timeline">
+      <article class="item">
+        <div class="when">Currently interning<br>Through January 2027</div>
+        <div>
+          <h3>Social Media Marketing Intern — Lucien Bags</h3>
+          <p>Creating social content, ad creatives and AI product shoots/films for a D2C bags brand, and supporting day-to-day e-commerce and campaign work.</p>
         </div>
-        <!-- About Text Content -->
-        <div class="about-content">
-          <p class="about-text">
-            I am a passionate and driven <strong>Digital Marketing Executive</strong> currently based in
-            <strong>Pahar Ganj, New Delhi</strong>. With a strong foundation in modern digital marketing
-            tools and platforms, I specialize in creating impactful campaigns that drive real business
-            results. My journey in digital marketing has equipped me with hands-on experience in managing
-            paid advertising campaigns across Meta (Facebook & Instagram) and Google Ads, while also
-            building SEO-optimized websites that rank higher and convert better.
-          </p>
-          <p class="about-text">
-            I am deeply passionate about understanding user behavior, analyzing performance metrics like
-            <strong>CTR, CPC, CPM, and conversion rates</strong>, and using those insights to continuously
-            refine campaign strategies. Whether it's crafting compelling ad copy, designing high-converting
-            landing pages, or building robust internal linking structures — I approach every task with a
-            detail-oriented and results-focused mindset.
-          </p>
-          <p class="about-text">
-            Currently seeking a <strong>Digital Marketing Intern/Executive role</strong> where I can
-            contribute to business growth while gaining deeper hands-on experience in the ever-evolving
-            digital landscape. I'm a quick learner, a creative thinker, and a team player who thrives
-            in collaborative environments.
-          </p>
-          <!-- About Info Grid -->
-          <div class="about-info-grid">
-            <div class="about-info-item">
-              <span class="info-label">Name</span>
-              <span class="info-value">MD Asif</span>
-            </div>
-            <div class="about-info-item">
-              <span class="info-label">Location</span>
-              <span class="info-value">Pahar Ganj, New Delhi</span>
-            </div>
-            <div class="about-info-item">
-              <span class="info-label">Email</span>
-              <span class="info-value">mdasif.21270@gmail.com</span>
-            </div>
-            <div class="about-info-item">
-              <span class="info-label">Phone</span>
-              <span class="info-value">8851292202</span>
-            </div>
-            <div class="about-info-item">
-              <span class="info-label">Role</span>
-              <span class="info-value">Digital Marketing Executive</span>
-            </div>
-            <div class="about-info-item">
-              <span class="info-label">Status</span>
-              <span class="info-value available">Available for Hire</span>
-            </div>
-          </div>
+      </article>
+      <article class="item">
+        <div class="when">6 months freelance</div>
+        <div>
+          <h3>Freelance Content &amp; AI Visuals — Montbold and Hawk Wings</h3>
+          <p>Social content, ad creatives and AI visuals for product brands, delivered as ready-to-post creative.</p>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
-  <!-- ============================
-       SKILLS SECTION
-  =============================== -->
-  <section class="skills section" id="skills">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">My Expertise</span>
-        <h2 class="section-title">Skills & Tools</h2>
-        <div class="section-line"></div>
-      </div>
-
-      <!-- Digital / Technical Skills -->
-      <div class="skills-category">
-        <h3 class="skills-category-title">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-          Digital &amp; Technical Skills
-        </h3>
-        <div class="skills-grid">
-          <!-- Skill Card: WordPress & Elementor Pro -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </div>
-            <h4 class="skill-name">WordPress & Elementor Pro</h4>
-            <p class="skill-desc">Building and designing professional, responsive websites using WordPress CMS paired with the powerful Elementor Pro page builder for pixel-perfect layouts and seamless user experiences.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 85%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Web Page Creation -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
-            </div>
-            <h4 class="skill-name">Web Page Creation</h4>
-            <p class="skill-desc">Crafting high-converting landing pages and multi-page websites from scratch, focusing on conversion-oriented design, clear CTAs, fast load times, and mobile-first responsiveness.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 80%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Google Search Console -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-            </div>
-            <h4 class="skill-name">Google Search Console</h4>
-            <p class="skill-desc">Monitoring website performance in Google search results, submitting sitemaps, fixing indexing issues, and analyzing search queries to improve organic visibility and click-through rates.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 82%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Google Ads -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-            </div>
-            <h4 class="skill-name">Google Ads</h4>
-            <p class="skill-desc">Creating and managing Search and Display ad campaigns, utilizing keyword match types for precise targeting, optimizing Quality Scores, and designing compelling ad extensions for better CPC performance.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 78%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Meta Ads -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-            </div>
-            <h4 class="skill-name">Meta Ads (Facebook + Instagram)</h4>
-            <p class="skill-desc">Running paid advertising campaigns across Facebook and Instagram, including audience targeting with custom and lookalike audiences, A/B testing creatives, and installing Facebook Pixel for advanced event tracking.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 80%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: SEO -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-            </div>
-            <h4 class="skill-name">SEO (Search Engine Optimization)</h4>
-            <p class="skill-desc">Comprehensive on-page and off-page SEO implementation including keyword research, meta tags optimization, alt tags, heading structure (H1/H2), site audits, backlink building, and achieving 90%+ SEO scores.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 88%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Email Marketing -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </div>
-            <h4 class="skill-name">Email Marketing</h4>
-            <p class="skill-desc">Designing and executing email marketing campaigns with compelling subject lines, segmented lists, and automated workflows to nurture leads, drive engagement, and increase customer retention rates.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 75%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Social Media Strategy -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
-            </div>
-            <h4 class="skill-name">Social Media Strategy</h4>
-            <p class="skill-desc">Developing comprehensive social media strategies that align with business goals, including content planning, audience engagement, platform-specific optimization, and performance tracking across channels.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 80%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: YouTube Marketing -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-            </div>
-            <h4 class="skill-name">YouTube Marketing</h4>
-            <p class="skill-desc">Leveraging YouTube as a marketing channel through video SEO, keyword-optimized titles and descriptions, thumbnail design strategy, and audience analytics to grow reach and subscriber engagement.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 72%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Digital Marketing Strategies -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-            </div>
-            <h4 class="skill-name">Digital Marketing Strategies</h4>
-            <p class="skill-desc">Formulating end-to-end digital marketing strategies that encompass paid advertising, organic growth, content marketing, and multi-channel campaigns tailored to specific business objectives and target audiences.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 82%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Copywriting -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-            </div>
-            <h4 class="skill-name">Copywriting</h4>
-            <p class="skill-desc">Writing persuasive and engaging marketing copy for ads, landing pages, emails, and social media posts that captures attention, communicates value propositions, and drives user action and conversions.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 78%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Canva Designing -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-            </div>
-            <h4 class="skill-name">Canva Designing</h4>
-            <p class="skill-desc">Creating visually appealing graphics, social media posts, ad creatives, banners, and marketing collateral using Canva's design tools to maintain brand consistency and professional visual communication.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 85%;"></div>
-            </div>
-          </div>
-          <!-- Skill Card: Analytics & Insights -->
-          <div class="skill-card">
-            <div class="skill-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></svg>
-            </div>
-            <h4 class="skill-name">Analytics & Insights</h4>
-            <p class="skill-desc">Interpreting campaign data and performance metrics to extract actionable insights, generate comprehensive reports, and make data-informed decisions that continuously improve marketing effectiveness and ROI.</p>
-            <div class="skill-level">
-              <div class="skill-bar" style="--skill-width: 80%;"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Soft Skills -->
-      <div class="skills-category">
-        <h3 class="skills-category-title">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          Soft Skills
-        </h3>
-        <div class="soft-skills-grid">
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
-            <div>
-              <span class="soft-skill-name">Public Speaking</span>
-              <span class="soft-skill-detail">Confident in presenting ideas, pitching strategies, and speaking at team meetings and events with clarity and conviction.</span>
-            </div>
-          </div>
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-            <div>
-              <span class="soft-skill-name">Event Management</span>
-              <span class="soft-skill-detail">Experience in planning, organizing, and coordinating events with attention to logistics, timelines, and audience engagement.</span>
-            </div>
-          </div>
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            <div>
-              <span class="soft-skill-name">Team Coordination</span>
-              <span class="soft-skill-detail">Skilled in collaborating with cross-functional teams, delegating tasks effectively, and ensuring projects stay aligned and on track.</span>
-            </div>
-          </div>
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <div>
-              <span class="soft-skill-name">Creativity</span>
-              <span class="soft-skill-detail">Bringing fresh and innovative ideas to campaigns, content, and problem-solving with a creative mindset that stands out.</span>
-            </div>
-          </div>
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <div>
-              <span class="soft-skill-name">Communication & Client Handling</span>
-              <span class="soft-skill-detail">Strong verbal and written communication skills with the ability to manage client expectations, present reports, and build lasting relationships.</span>
-            </div>
-          </div>
-          <div class="soft-skill-tag">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            <div>
-              <span class="soft-skill-name">Time Management</span>
-              <span class="soft-skill-detail">Effectively prioritizing tasks, meeting deadlines, and managing multiple projects simultaneously without compromising on quality.</span>
-            </div>
-          </div>
-        </div>
-      </div>
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub">The mix I bring to a marketing team: strategy, creative production and AI-assisted speed.</p>
+    <div class="chips">
+      <span class="chip">Social media strategy</span>
+      <span class="chip">Ad creatives</span>
+      <span class="chip">AI product shoots</span>
+      <span class="chip">AI video &amp; films</span>
+      <span class="chip">Reel &amp; UGC scripts</span>
+      <span class="chip">Meme marketing</span>
+      <span class="chip">Influencer collaborations</span>
+      <span class="chip">E-commerce operations</span>
+      <span class="chip">Performance marketing</span>
+      <span class="chip">Canva designing</span>
     </div>
   </section>
 
-  <!-- ============================
-       EXPERIENCE SECTION
-  =============================== -->
-  <section class="experience section" id="experience">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">What I've Done</span>
-        <h2 class="section-title">Experience</h2>
-        <div class="section-line"></div>
-      </div>
-
-      <!-- Current Role Badge -->
-      <div class="role-badge">
-        <div class="role-pulse"></div>
-        <span>Digital Marketer — 2025 - Present</span>
-      </div>
-
-      <div class="experience-grid">
-        <!-- Experience Card 1: Web Design & Landing Page -->
-        <div class="exp-card">
-          <div class="exp-card-header">
-            <div class="exp-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </div>
-            <div class="exp-number">01</div>
-          </div>
-          <h3 class="exp-title">Web Design & Landing Page</h3>
-          <p class="exp-summary">Designing and developing conversion-optimized websites and landing pages using modern tools and best practices.</p>
-          <ul class="exp-list">
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Designed fully responsive websites using <strong>WordPress</strong> combined with <strong>Elementor Pro</strong>, ensuring seamless user experience across all devices and screen sizes with modern, clean layouts.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Created high-converting <strong>landing pages</strong> with a strong focus on conversion rate optimization and strategic <strong>CTA (Call-to-Action) placement</strong> to guide visitors toward desired actions effectively.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Installed and configured essential <strong>WordPress plugins</strong> covering SEO optimization, website security hardening, performance caching, and contact form integration for complete site functionality.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Improved <strong>website loading speed</strong> significantly by leveraging optimization tools including image compression, lazy loading, minification of CSS/JS, and browser caching implementation.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Designed professional <strong>blog layouts</strong> with clean typography and built strategic <strong>internal linking structures</strong> to improve user navigation, reduce bounce rates, and boost SEO performance.</p>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Experience Card 2: SEO & Website Optimisation -->
-        <div class="exp-card">
-          <div class="exp-card-header">
-            <div class="exp-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-            </div>
-            <div class="exp-number">02</div>
-          </div>
-          <h3 class="exp-title">SEO & Website Optimisation</h3>
-          <p class="exp-summary">Implementing comprehensive SEO strategies to maximize organic visibility and search engine rankings.</p>
-          <ul class="exp-list">
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Conducted thorough <strong>keyword research</strong> using <strong>Google Keyword Planner</strong> and <strong>Google Suggest</strong> to identify high-volume, low-competition keywords that align with target audience search intent.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Implemented comprehensive <strong>On-Page SEO</strong> best practices including optimized title tags, meta descriptions, <strong>alt tags</strong> for images, and properly structured <strong>H1/H2 heading hierarchy</strong> across all pages.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Conducted detailed <strong>site audits</strong> to identify and fix technical SEO issues, resolving indexing problems and ensuring all important pages are properly crawled and indexed by search engines.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Submitted <strong>XML sitemaps</strong> via <strong>Google Search Console</strong>, monitored crawl errors, and ensured smooth communication between the website and Google's indexing infrastructure for maximum visibility.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Built a foundation of <strong>quality backlinks</strong> through strategic profile creation, business directory listings, and guest blog contributions, contributing to improved domain authority and search rankings.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Successfully improved overall <strong>SEO score to 90%+</strong> through consistent optimization efforts, regular audits, and implementation of technical and content-based SEO improvements.</p>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Experience Card 3: Meta Ads -->
-        <div class="exp-card">
-          <div class="exp-card-header">
-            <div class="exp-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-            </div>
-            <div class="exp-number">03</div>
-          </div>
-          <h3 class="exp-title">Meta Ads (Facebook + Instagram)</h3>
-          <p class="exp-summary">Managing paid advertising campaigns across Meta platforms to drive traffic, engagement, and conversions.</p>
-          <ul class="exp-list">
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Created and managed <strong>test campaigns</strong> optimized for both <strong>traffic generation</strong> and <strong>audience engagement</strong>, experimenting with different objectives to identify the most effective approach for each goal.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Designed compelling <strong>ad creatives</strong> and conducted systematic <strong>A/B testing</strong> of copy variations to determine which messaging, visuals, and formats resonated most effectively with the target audience.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Set up sophisticated <strong>audience targeting</strong> strategies including <strong>custom audiences</strong> from existing data and <strong>lookalike audiences</strong> to expand reach to new high-potential prospects with similar profiles.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Analysed key performance metrics including <strong>CPC (Cost Per Click)</strong>, <strong>CTR (Click-Through Rate)</strong>, and <strong>CPM (Cost Per Mille)</strong> to continuously optimize campaign performance and budget allocation.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Installed and configured <strong>Facebook Pixel</strong> on websites for advanced <strong>event tracking</strong>, enabling retargeting capabilities, conversion tracking, and data-driven audience building for future campaigns.</p>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Experience Card 4: Google Ads -->
-        <div class="exp-card">
-          <div class="exp-card-header">
-            <div class="exp-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
-            </div>
-            <div class="exp-number">04</div>
-          </div>
-          <h3 class="exp-title">Google Ads</h3>
-          <p class="exp-summary">Creating and optimizing Google Search and Display campaigns for local and demo business growth.</p>
-          <ul class="exp-list">
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Created both <strong>Search</strong> and <strong>Display ad campaigns</strong> for demo and local business accounts, developing targeted advertising strategies tailored to specific business objectives and local market conditions.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Utilized various <strong>keyword match types</strong> (broad, phrase, and exact match) to precisely control ad targeting, ensuring ads are shown to the most relevant search queries while minimizing wasted ad spend.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Designed and implemented <strong>ad extensions</strong> including <strong>sitelinks</strong>, <strong>callout extensions</strong>, and structured snippets to increase ad real estate, improve click-through rates, and provide additional value to searchers.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Optimized campaigns systematically for better <strong>Quality Score</strong> by improving ad relevance, landing page experience, and expected CTR, resulting in <strong>lower CPC</strong> and better ad positioning.</p>
-            </li>
-            <li>
-              <span class="exp-bullet"></span>
-              <p>Conducted in-depth <strong>competitor analysis</strong> using <strong>SEMrush</strong> to study competitor ad strategies, identify keyword opportunities, and develop differentiated campaigns that outperform competing advertisers.</p>
-            </li>
-          </ul>
-        </div>
-      </div>
+  <section id="education">
+    <h2>Education &amp; certifications</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Education</span>
+        <h3>Masters in Digital Marketing</h3>
+        <p>Digital marketing training covering social media, content and performance marketing.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Currently pursuing</span>
+        <h3>B.Com (Program) — SOL</h3>
+        <p>Currently pursuing B.Com (Program) from SOL, School of Open Learning.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Certifications</span>
+        <h3>4x HubSpot Academy certified</h3>
+        <p>Certified across content marketing, social media, email marketing and SEO.</p>
+      </article>
     </div>
   </section>
 
-  <!-- ============================
-       EDUCATION SECTION
-  =============================== -->
-  <section class="education section" id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">My Background</span>
-        <h2 class="section-title">Education</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="education-timeline">
-        <div class="timeline-line"></div>
-        <div class="edu-card">
-          <div class="edu-dot">
-            <div class="edu-dot-inner"></div>
-          </div>
-          <div class="edu-content">
-            <div class="edu-year">2025 — Continuing</div>
-            <h3 class="edu-title">Senior Secondary</h3>
-            <p class="edu-institution">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
-              DU SOL (Delhi University — School of Open Learning)
-            </p>
-            <p class="edu-desc">Currently pursuing Senior Secondary education through the Delhi University School of Open Learning (DU SOL), balancing academic studies with professional digital marketing skill development and hands-on industry experience. The program provides a flexible learning environment that allows for continuous growth in both academic knowledge and practical career-oriented expertise in the digital marketing domain.</p>
-            <span class="edu-status">Status: Passed &amp; Continuing</span>
-          </div>
-        </div>
+  <section id="contact">
+    <div class="contact">
+      <h2>Let’s build content people remember.</h2>
+      <p>I am looking for full-time Social Media Marketing, Content Creator and AI Visual roles in Delhi or remote-India. Work samples and portfolio can be shared on request.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:asifkhan885129@gmail.com">asifkhan885129@gmail.com</a>
+        <a class="btn ghost" href="tel:+918851292202">+91 88512 92202</a>
       </div>
     </div>
   </section>
+</main>
 
-  <!-- ============================
-       CERTIFICATES SECTION
-  =============================== -->
-  <section class="certificates section" id="certificates">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">My Credentials</span>
-        <h2 class="section-title">Certificates</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="cert-grid">
-        <!-- Certificate 1 -->
-        <div class="cert-card">
-          <div class="cert-ribbon">HubSpot</div>
-          <div class="cert-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
-          </div>
-          <h4 class="cert-name">Content Marketing</h4>
-          <p class="cert-issuer">HubSpot Academy</p>
-          <p class="cert-desc">Certified in content marketing strategies including content creation, planning editorial calendars, storytelling frameworks, and distributing content effectively to attract, engage, and convert target audiences.</p>
-        </div>
-        <!-- Certificate 2 -->
-        <div class="cert-card">
-          <div class="cert-ribbon">HubSpot</div>
-          <div class="cert-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
-          </div>
-          <h4 class="cert-name">SEO</h4>
-          <p class="cert-issuer">HubSpot Academy</p>
-          <p class="cert-desc">Certified in search engine optimization covering on-page SEO, technical SEO, link building strategies, keyword research methodologies, and optimizing websites for improved organic search visibility and rankings.</p>
-        </div>
-        <!-- Certificate 3 -->
-        <div class="cert-card">
-          <div class="cert-ribbon">HubSpot</div>
-          <div class="cert-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          </div>
-          <h4 class="cert-name">Email Marketing</h4>
-          <p class="cert-issuer">HubSpot Academy</p>
-          <p class="cert-desc">Certified in email marketing fundamentals including list segmentation, crafting high-converting email campaigns, A/B testing subject lines, automation workflows, and measuring email performance metrics.</p>
-        </div>
-        <!-- Certificate 4 -->
-        <div class="cert-card">
-          <div class="cert-ribbon">Google</div>
-          <div class="cert-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h4M7 12h8"/></svg>
-          </div>
-          <h4 class="cert-name">Google Ads Display</h4>
-          <p class="cert-issuer">Google</p>
-          <p class="cert-desc">Certified in Google Display advertising including responsive display ads, audience targeting on the Google Display Network, remarketing strategies, visual ad creation, and campaign performance optimization.</p>
-        </div>
-        <!-- Certificate 5 -->
-        <div class="cert-card">
-          <div class="cert-ribbon">HubSpot</div>
-          <div class="cert-icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
-          </div>
-          <h4 class="cert-name">Social Media</h4>
-          <p class="cert-issuer">HubSpot Academy</p>
-          <p class="cert-desc">Certified in social media marketing covering platform strategy, content creation, community management, social listening, paid social advertising, and measuring social media ROI across multiple platforms.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================
-       CONTACT SECTION
-  =============================== -->
-  <section class="contact section" id="contact">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Let's Connect</span>
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="contact-grid">
-        <!-- Contact Info Cards -->
-        <div class="contact-info">
-          <p class="contact-intro">I'm actively seeking a <strong>Digital Marketing Intern/Executive role</strong> where I can contribute to business growth. Feel free to reach out to me through any of the channels below — I'd love to connect and discuss how I can add value to your team.</p>
-          <div class="contact-cards">
-            <a href="mailto:mdasif.21270@gmail.com" class="contact-card">
-              <div class="contact-card-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div>
-                <h4>Email</h4>
-                <p>mdasif.21270@gmail.com</p>
-              </div>
-            </a>
-            <a href="tel:+918851292202" class="contact-card">
-              <div class="contact-card-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div>
-                <h4>Phone</h4>
-                <p>+91 8851292202</p>
-              </div>
-            </a>
-            <div class="contact-card">
-              <div class="contact-card-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <h4>Location</h4>
-                <p>Pahar Ganj, New Delhi, India</p>
-              </div>
-            </div>
-          </div>
-          <!-- Availability -->
-          <div class="availability-badge">
-            <div class="avail-dot"></div>
-            <span>Currently available for new opportunities</span>
-          </div>
-        </div>
-        <!-- Contact Form -->
-        <div class="contact-form-wrapper">
-          <form class="contact-form" action="#" method="POST">
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
-            </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" placeholder="Enter your email address" required>
-            </div>
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-submit">
-              <span>Send Message</span>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            </button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============================
-       FOOTER
-  =============================== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <span class="logo-bracket">&lt;</span>MD ASIF<span class="logo-bracket">/&gt;</span>
-        </div>
-        <p class="footer-text">Digital Marketing Executive — Turning Data into Growth</p>
-        <div class="footer-links">
-          <a href="#hero">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-bottom">
-          <p>&copy; 2025 MD Asif. All Rights Reserved. Designed with passion.</p>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ============================
-       BACK TO TOP BUTTON
-  =============================== -->
-  <a href="#hero" class="back-to-top" id="backToTop">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
-  </a>
-
-  <!-- ============================
-       MINIMAL JAVASCRIPT FOR INTERACTIONS
-  =============================== -->
-  <script>
-    // Navbar scroll effect
-    window.addEventListener('scroll', () => {
-      const navbar = document.getElementById('navbar');
-      const backToTop = document.getElementById('backToTop');
-      if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-      if (window.scrollY > 500) {
-        backToTop.classList.add('visible');
-      } else {
-        backToTop.classList.remove('visible');
-      }
-    });
-
-    // Close mobile menu on link click
-    document.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        document.getElementById('nav-menu').classList.remove('active');
-        document.getElementById('hamburger').classList.remove('active');
-      });
-    });
-
-    // Intersection Observer for scroll animations
-    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('animate-in');
-        }
-      });
-    }, observerOptions);
-
-    document.querySelectorAll('.skill-card, .exp-card, .cert-card, .edu-card, .contact-card, .soft-skill-tag, .about-info-card').forEach(el => {
-      observer.observe(el);
-    });
-
-    // Active nav link on scroll
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-      const scrollY = window.pageYOffset;
-      sections.forEach(section => {
-        const sectionHeight = section.offsetHeight;
-        const sectionTop = section.offsetTop - 100;
-        const sectionId = section.getAttribute('id');
-        const navLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
-        if (navLink) {
-          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            navLink.classList.add('active');
-          } else {
-            navLink.classList.remove('active');
-          }
-        }
-      });
-    });
-  </script>
-
+<footer>
+  <div class="wrap">© Md Asif · Social Media Marketing · Content Creation · AI Visuals · New Delhi, India</div>
+</footer>
 </body>
 </html>
